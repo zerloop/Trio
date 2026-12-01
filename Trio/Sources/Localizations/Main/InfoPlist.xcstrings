@@ -1,0 +1,135 @@
+{
+  "sourceLanguage" : "en",
+  "version" : "1.0",
+  "strings" : {
+    "NFCReaderUsageDescription" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NFC, Libre sensörlerini taramak için kullanılır."
+          }
+        }
+      },
+      "comment" : "Privacy - NFC Scan Usage Description",
+      "extractionState" : "extracted_with_value"
+    },
+    "NSAlarmKitUsageDescription" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio, acil glukoz ve pompa uyarılarının telefonunuz sessizdeyken veya bir Odak etkinken bile size ulaşabilmesi için alarmları kullanır."
+          }
+        }
+      },
+      "comment" : "Privacy - Alarm Kit Usage Description",
+      "extractionState" : "stale"
+    },
+    "NSBluetoothAlwaysUsageDescription" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bluetooth, insülin pompası ve sürekli glukoz izleme cihazlarıyla iletişim kurmak için kullanılır"
+          }
+        }
+      },
+      "comment" : "Privacy - Bluetooth Always Usage Description",
+      "extractionState" : "extracted_with_value"
+    },
+    "NSBluetoothPeripheralUsageDescription" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bluetooth, insülin pompası ve sürekli glukoz izleme cihazlarıyla iletişim kurmak için kullanılır"
+          }
+        }
+      },
+      "comment" : "Privacy - Bluetooth Peripheral Usage Description",
+      "extractionState" : "extracted_with_value"
+    },
+    "NSCalendarsFullAccessUsageDescription" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glukoz değerlerini içeren etkinlikler oluşturup bunların Apple Watch ve CarPlay üzerinde görüntülenebilmesi için"
+          }
+        }
+      },
+      "comment" : "Privacy - Calendars Full Access Usage Description",
+      "extractionState" : "extracted_with_value"
+    },
+    "NSCalendarsUsageDescription" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Takvim, yeni glukoz etkinlikleri oluşturmak için kullanılır."
+          }
+        }
+      },
+      "comment" : "Privacy - Calendars Usage Description",
+      "extractionState" : "extracted_with_value"
+    },
+    "NSContactsUsageDescription" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio'nun, 'Contact Trick' özelliğiyle Apple Watch kişi komplikasyonunuzu canlı olarak güncelleyebilmesi için kişilerinize erişmesine izin verir."
+          }
+        }
+      },
+      "comment" : "Privacy - Contacts Usage Description"
+    },
+    "NSFaceIDUsageDescription" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bolusa yetkili erişim için"
+          }
+        }
+      },
+      "comment" : "Privacy - Face ID Usage Description",
+      "extractionState" : "extracted_with_value"
+    },
+    "NSHealthShareUsageDescription" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sağlık uygulaması; kan glukozu, insülin ve karbonhidratları saklamak için kullanılır"
+          }
+        }
+      },
+      "comment" : "Privacy - Health Share Usage Description"
+    },
+    "NSHealthUpdateUsageDescription" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sağlık uygulaması; kan glukozu, insülin ve karbonhidratları saklamak için kullanılır"
+          }
+        }
+      },
+      "comment" : "Privacy - Health Update Usage Description"
+    },
+    "NSHumanReadableCopyright" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      },
+      "comment" : "Copyright (human-readable)",
+      "extractionState" : "extracted_with_value"
+    }
+  }
+}
