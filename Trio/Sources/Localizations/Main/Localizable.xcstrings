@@ -2,6 +2,16 @@
   "sourceLanguage" : "en",
   "version" : "1.1",
   "strings" : {
+    "" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : ""
+          }
+        }
+      }
+    },
     "\n\nTap 'Add' to continue with selected amount." : {
       "localizations" : {
         "tr" : {
@@ -73,6 +83,106 @@
       },
       "comment" : "Import ErrorImport Error",
       "extractionState" : "manual"
+    },
+    " " : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " "
+          }
+        }
+      }
+    },
+    "%@ cannot be activated again until it is edited: %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, düzenlenmeden yeniden etkinleştirilemez: %@"
+          }
+        }
+      }
+    },
+    "%@ cannot be activated. This start will not switch until it is edited." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ etkinleştirilemiyor. Bu başlangıç, düzenlenmeden geçiş yapmayacak."
+          }
+        }
+      }
+    },
+    "Cannot be activated: %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etkinleştirilemiyor: %@"
+          }
+        }
+      }
+    },
+    "Cannot be switched back to after another profile is activated: %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Başka bir profil etkinleştirildikten sonra buna geri dönülemez: %@"
+          }
+        }
+      }
+    },
+    "Profiles Need Attention" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profiller Dikkat Gerektiriyor"
+          }
+        }
+      }
+    },
+    "Some basal rates of this schedule are above the max basal rate or are not rates your pump supports. Each is shown as the nearest rate that can be saved. Check them before you save." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu programdaki bazı bazal hızlar maksimum bazal hızın üzerinde ya da pompanızın desteklemediği hızlar. Her biri kaydedilebilecek en yakın hız olarak gösteriliyor. Kaydetmeden önce kontrol edin."
+          }
+        }
+      }
+    },
+    "These profiles cannot be activated until they are edited: %@. Open Therapy Profiles to see why." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu profiller düzenlenmeden etkinleştirilemez: %@. Nedenini görmek için Tedavi Profilleri'ni açın."
+          }
+        }
+      }
+    },
+    "These profiles have basal rates above %@ U/hr and cannot be activated until they are edited: %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu profillerin bazal hızları %@ U/sa üzerinde ve düzenlenmeden etkinleştirilemez: %@."
+          }
+        }
+      }
+    },
+    " " : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : " "
+          }
+        }
+      }
     },
     "  ◦ A TBR higher than your scheduled rate will increase IOB" : {
       "localizations" : {
@@ -393,6 +503,17 @@
         }
       }
     },
+    "—" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "—"
+          }
+        }
+      },
+      "comment" : "A placeholder text that can be used in place of a value that is not yet available."
+    },
     ", %lld%%" : {
       "localizations" : {
         "tr" : {
@@ -598,6 +719,17 @@
         }
       }
     },
+    "/ 100" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "/ 100"
+          }
+        }
+      },
+      "comment" : "A unit of measurement for the GRI score"
+    },
     "%" : {
       "localizations" : {
         "tr" : {
@@ -620,6 +752,17 @@
         }
       },
       "extractionState" : "stale"
+    },
+    "%.2f U" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%.2f U"
+          }
+        }
+      },
+      "comment" : "Insulin amount in units in the meal-time reminder summary"
     },
     "%@" : {
       "localizations" : {
@@ -662,6 +805,48 @@
         }
       }
     },
+    "%@ · %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · %@"
+          }
+        }
+      },
+      "comment" : "A sub-label that shows the date range and the number of charts in a saved report."
+    },
+    "%@ · %@ · %@ (%@)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · %@ · %@ (%@)"
+          }
+        }
+      },
+      "comment" : "PDF export header subtitle: data type, chart type, and range with its date span. Arguments: data type name, chart type name, range name, date range string."
+    },
+    "%@ · %@ starts" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · %@ başlıyor"
+          }
+        }
+      }
+    },
+    "%@ · loop %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · döngü %@"
+          }
+        }
+      }
+    },
     "%@ (%@-%@)" : {
       "localizations" : {
         "tr" : {
@@ -679,6 +864,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$@ (mod %2$@ kullanıyor)"
+          }
+        }
+      }
+    },
+    "%@ (paused)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ (duraklatıldı)"
           }
         }
       }
@@ -703,6 +898,26 @@
         }
       }
     },
+    "%@ %@ at %@ is not a multiple of %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ %@, %@ saatinde, %@ değerinin katı değil."
+          }
+        }
+      }
+    },
+    "%@ %@ at %@ is outside %@–%@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ %@, %@ saatinde, %@–%@ aralığının dışında."
+          }
+        }
+      }
+    },
     "%@ %%" : {
       "localizations" : {
         "tr" : {
@@ -713,6 +928,37 @@
         }
       },
       "extractionState" : "stale"
+    },
+    "%@ ago" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ önce"
+          }
+        }
+      },
+      "comment" : "Accessibility: elapsed time; %@ is a duration like \"1 hour, 59 minutes\". Word it so %@ stays unchanged (German: \"%@ her\")."
+    },
+    "%@ ago · loop %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ önce · döngü %@"
+          }
+        }
+      }
+    },
+    "%@ already starts %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ zaten %@ başlıyor."
+          }
+        }
+      }
     },
     "%@ and %lld g fat" : {
       "localizations" : {
@@ -803,6 +1049,16 @@
       "comment" : "Accessibility: treatments face",
       "extractionState" : "stale"
     },
+    "%@ Insulin" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ İnsülin"
+          }
+        }
+      }
+    },
     "%@ is on. %@" : {
       "localizations" : {
         "tr" : {
@@ -819,6 +1075,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ çalışıyor"
+          }
+        }
+      }
+    },
+    "%@ is used by %lld scheduled switches, which will be removed." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, %lld zamanlanmış geçiş tarafından kullanılıyor; bunlar kaldırılacak."
+          }
+        }
+      }
+    },
+    "%@ is used by 1 scheduled switch, which will be removed." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, 1 zamanlanmış geçiş tarafından kullanılıyor; bu geçiş kaldırılacak."
           }
         }
       }
@@ -845,6 +1121,56 @@
       "comment" : "Accessibility: treatments face",
       "extractionState" : "stale"
     },
+    "%@ starts %@ %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ %@ %@ başlıyor"
+          }
+        }
+      }
+    },
+    "%@ starts every %@ and stays active until the next scheduled start." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ her %@ başlıyor ve bir sonraki zamanlanmış başlangıca kadar etkin kalıyor."
+          }
+        }
+      }
+    },
+    "%@ stays active until %@ starts %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, %@ %@ başlayana kadar etkin kalır."
+          }
+        }
+      }
+    },
+    "%@ to below %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ile %@ altı"
+          }
+        }
+      }
+    },
+    "%@ Trio imports its values as the Default profile." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Trio bu değerleri Varsayılan profil olarak içe aktarır."
+          }
+        }
+      }
+    },
     "%@-%@" : {
       "localizations" : {
         "tr" : {
@@ -861,6 +1187,66 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%1$@: %2$@"
+          }
+        }
+      }
+    },
+    "%@: each entry needs a start time and a value." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: her girdinin bir başlangıç saati ve bir değeri olmalıdır."
+          }
+        }
+      }
+    },
+    "%@: start times must be in ascending order." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: başlangıç saatleri artan sırada olmalıdır."
+          }
+        }
+      }
+    },
+    "%@: start times must be on the hour or half hour." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: başlangıç saatleri tam saat veya buçuk olmalıdır."
+          }
+        }
+      }
+    },
+    "%@: the schedule has more than %lld entries." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: program %lld girdiden fazlasını içeriyor."
+          }
+        }
+      }
+    },
+    "%@: the schedule is empty." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: program boş."
+          }
+        }
+      }
+    },
+    "%@: the schedule must start at midnight." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: program gece yarısında başlamalıdır."
           }
         }
       }
@@ -1032,6 +1418,17 @@
       },
       "extractionState" : "stale"
     },
+    "%lld charts" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld grafik"
+          }
+        }
+      },
+      "comment" : "Plural chart count shown under a saved report preset's name. Argument: chart count."
+    },
     "%lld g" : {
       "localizations" : {
         "tr" : {
@@ -1078,6 +1475,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld dk"
+          }
+        }
+      }
+    },
+    "%lld of %lld characters" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld / %lld karakter"
+          }
+        }
+      }
+    },
+    "%lld scheduled switches could not be read." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld zamanlanmış geçiş okunamadı."
+          }
+        }
+      }
+    },
+    "%lld starts paused." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld başlangıç duraklatıldı."
           }
         }
       }
@@ -1817,6 +2244,17 @@
       },
       "comment" : "Name of the bolus display threshold option that represents 0.5 units."
     },
+    "1 chart" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "1 grafik"
+          }
+        }
+      },
+      "comment" : "Singular chart count shown under a saved report preset's name."
+    },
     "1 U and over" : {
       "localizations" : {
         "tr" : {
@@ -1879,6 +2317,17 @@
         }
       },
       "comment" : "Abbreviation for three months"
+    },
+    "3-Month" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "3 Aylık"
+          }
+        }
+      },
+      "comment" : "A full-word name for the 3-month period."
     },
     "3. Tap on \"Data Access & Devices\"." : {
       "localizations" : {
@@ -2164,6 +2613,16 @@
         }
       }
     },
+    "A bolus was in progress." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bir bolus sürüyordu."
+          }
+        }
+      }
+    },
     "A display of On/On indicates both Dynamic ISF and CR are enabled. On/Off indicates only Dynamic ISF is enabled. Dynamic CR cannot be enabled when Dynamic ISF is disabled." : {
       "localizations" : {
         "tr" : {
@@ -2226,12 +2685,42 @@
       },
       "comment" : "Message for update available alert"
     },
+    "A paused start does not run until you resume it. Nothing is switched when you resume; the start runs again at its next time." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duraklatılmış bir başlangıç, siz sürdürmeden çalışmaz. Sürdürdüğünüzde hiçbir geçiş yapılmaz; başlangıç bir sonraki zamanında yeniden çalışır."
+          }
+        }
+      }
+    },
     "A pre-condition to have Temp Targets adjust Sensitivity is that the respective Target Behavior settings High Temp Target Raises Sensitivity or Low Temp Target Lowers Sensitivity are set to enabled." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Geçici Hedeflerin Duyarlılığı ayarlayabilmesi için ön koşul, ilgili Hedef Davranışı ayarlarından Yüksek Geçici Hedef Duyarlılığı Artırır veya Düşük Geçici Hedef Duyarlılığı Azaltır seçeneğinin etkin olmasıdır."
+          }
+        }
+      }
+    },
+    "A profile holds basal rates, carb ratios, insulin sensitivities and glucose targets. Trio always uses the active profile, and editing the therapy settings edits the active profile." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bir profil bazal hızları, karbonhidrat oranlarını, insülin duyarlılıklarını ve glukoz hedeflerini içerir. Trio her zaman etkin profili kullanır; tedavi ayarlarını düzenlemek etkin profili düzenler."
+          }
+        }
+      }
+    },
+    "A profile named %@ already exists." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ adlı bir profil zaten var."
           }
         }
       }
@@ -2320,6 +2809,26 @@
       },
       "comment" : "A comparison operator."
     },
+    "Above %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Üstü"
+          }
+        }
+      }
+    },
+    "Above %@ through %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ üstü ile %@ arası"
+          }
+        }
+      }
+    },
     "above range" : {
       "localizations" : {
         "tr" : {
@@ -2331,6 +2840,17 @@
       },
       "comment" : "Accessibility: glucose range"
     },
+    "Acoustic" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Akustik"
+          }
+        }
+      },
+      "comment" : "The category of the alarm sound."
+    },
     "Activate" : {
       "localizations" : {
         "tr" : {
@@ -2341,6 +2861,16 @@
         }
       },
       "comment" : "A button that activates a preset."
+    },
+    "Activate %@?" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ etkinleştirilsin mi?"
+          }
+        }
+      }
     },
     "Activate an override" : {
       "localizations" : {
@@ -2372,6 +2902,26 @@
         }
       },
       "comment" : "A confirmation dialog that asks the user to confirm the activation of a preset."
+    },
+    "Activate Profile" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profili Etkinleştir"
+          }
+        }
+      }
+    },
+    "Activating a profile sends its basal rates to the pump first. Only when the pump accepts them does Trio start using the profile's carb ratios, insulin sensitivities and glucose targets." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bir profili etkinleştirmek önce bazal hızlarını pompaya gönderir. Trio, profilin karbonhidrat oranlarını, insülin duyarlılıklarını ve glukoz hedeflerini yalnızca pompa bunları kabul ettikten sonra kullanmaya başlar."
+          }
+        }
+      }
     },
     "active" : {
       "localizations" : {
@@ -2405,6 +2955,16 @@
         }
       },
       "comment" : "A section header for the active glucose alert."
+    },
+    "Active profile %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etkin profil %@"
+          }
+        }
+      }
     },
     "Active Time" : {
       "localizations" : {
@@ -2760,6 +3320,16 @@
         }
       }
     },
+    "Add Preset" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ön Ayar Ekle"
+          }
+        }
+      }
+    },
     "Add Preset or Override by tapping 'Add Override +' in the top right-hand corner of the screen." : {
       "localizations" : {
         "tr" : {
@@ -2800,6 +3370,26 @@
         }
       },
       "comment" : "The title of the pump chooser in settings"
+    },
+    "Add Scheduled Switch" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamanlanmış Geçiş Ekle"
+          }
+        }
+      }
+    },
+    "Add Screenshots" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ekran Görüntüsü Ekle"
+          }
+        }
+      }
     },
     "Add Simulator" : {
       "localizations" : {
@@ -2939,6 +3529,16 @@
         }
       },
       "extractionState" : "manual"
+    },
+    "Adds this widget to the layout" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu widget'ı düzene ekler"
+          }
+        }
+      }
     },
     "Adds Transmitter Battery" : {
       "localizations" : {
@@ -3154,6 +3754,17 @@
       },
       "extractionState" : "manual"
     },
+    "Alarms active" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alarmlar etkin"
+          }
+        }
+      },
+      "comment" : "A description of the alarms that are active."
+    },
     "Alarms cannot alert you. Tap to fix." : {
       "localizations" : {
         "tr" : {
@@ -3316,6 +3927,16 @@
       "comment" : "Minimum Safety Threshold",
       "extractionState" : "manual"
     },
+    "All Logs" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tüm Günlükler"
+          }
+        }
+      }
+    },
     "All Past Days of Data " : {
       "localizations" : {
         "tr" : {
@@ -3344,6 +3965,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tüm ayarlar varsayılan değerlerinde."
+          }
+        }
+      }
+    },
+    "All starts are paused." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tüm başlangıçlar duraklatıldı."
           }
         }
       }
@@ -3597,6 +4228,16 @@
       "comment" : "Description",
       "extractionState" : "manual"
     },
+    "Already in the layout" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zaten düzende"
+          }
+        }
+      }
+    },
     "Already set for Day & Night. Change the alarm time window to add a second alarm for the same type." : {
       "localizations" : {
         "tr" : {
@@ -3648,6 +4289,16 @@
         }
       },
       "extractionState" : "manual"
+    },
+    "Also Sent" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayrıca Gönderildi"
+          }
+        }
+      }
     },
     "Also triggered when the lowest forecasted glucose (minPredBG) is < %@ %@." : {
       "localizations" : {
@@ -3783,6 +4434,17 @@
           }
         }
       }
+    },
+    "Amy" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Amy"
+          }
+        }
+      },
+      "comment" : "Name of a spoken alert voice."
     },
     "An external bolus of %@ U of insulin was recorded." : {
       "localizations" : {
@@ -4080,6 +4742,26 @@
       },
       "extractionState" : "manual"
     },
+    "Ask on Discord" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Discord'da Sor"
+          }
+        }
+      }
+    },
+    "Ask on Facebook" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Facebook'ta Sor"
+          }
+        }
+      }
+    },
     "at least" : {
       "localizations" : {
         "tr" : {
@@ -4096,6 +4778,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Varsayılan ayarda, hesaplamanın %35'i son 24 saatteki insülin kullanımına, kalan %65'i ise son 10 günlük verilere dayanır."
+          }
+        }
+      }
+    },
+    "At those times the profile active before stays active until the next scheduled start." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu zamanlarda önceden etkin olan profil, bir sonraki zamanlanmış başlangıca kadar etkin kalır."
+          }
+        }
+      }
+    },
+    "Attach My Logs" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Günlüklerimi Ekle"
           }
         }
       }
@@ -4474,6 +5176,16 @@
         }
       }
     },
+    "Available Widgets" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kullanılabilir Widget'lar"
+          }
+        }
+      }
+    },
     "Average" : {
       "localizations" : {
         "tr" : {
@@ -4485,6 +5197,50 @@
       },
       "comment" : "Average BG ="
     },
+    "Average of the Last 3 Months" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Son 3 Ayın Ortalaması"
+          }
+        }
+      },
+      "comment" : "Stats banner subtitle"
+    },
+    "Average of the Last 7 Days" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Son 7 Günün Ortalaması"
+          }
+        }
+      },
+      "comment" : "Stats banner subtitle"
+    },
+    "Average of the Last 24 Hours" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Son 24 Saatin Ortalaması"
+          }
+        }
+      },
+      "comment" : "Stats banner subtitle"
+    },
+    "Average of the Last Month" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Son Ayın Ortalaması"
+          }
+        }
+      },
+      "comment" : "Stats banner subtitle"
+    },
     "Average:" : {
       "localizations" : {
         "tr" : {
@@ -4494,6 +5250,17 @@
           }
         }
       }
+    },
+    "Averages" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ortalamalar"
+          }
+        }
+      },
+      "comment" : "Home stats panel face option"
     },
     "Avg" : {
       "localizations" : {
@@ -4714,12 +5481,42 @@
         }
       }
     },
+    "Basal rate %@ U/hr at %@ exceeds the max basal rate of %@ U/hr." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bazal hız %@ U/sa, %@ saatinde, %@ U/sa olan maksimum bazal hızı aşıyor."
+          }
+        }
+      }
+    },
+    "Basal rate %@ U/hr at %@ is not supported by the pump." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bazal hız %@ U/sa, %@ saatinde, pompa tarafından desteklenmiyor."
+          }
+        }
+      }
+    },
     "Basal Rate Adjustment" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bazal Hız Ayarlaması"
+          }
+        }
+      }
+    },
+    "Basal rate at %@ must be greater than 0 U/hr." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ saatindeki bazal hız 0 U/sa üzerinde olmalıdır."
           }
         }
       }
@@ -4869,6 +5666,16 @@
       },
       "comment" : "A label describing a glucose value is below."
     },
+    "Below %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Altı"
+          }
+        }
+      }
+    },
     "Below is the exact JSON object Trio would send right now. No glucose, insulin, carbs, credentials, or settings values are included." : {
       "localizations" : {
         "tr" : {
@@ -4896,6 +5703,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Beta (TestFlight) Sona Erme Tarihi"
+          }
+        }
+      }
+    },
+    "BG" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BG"
           }
         }
       }
@@ -5410,6 +6227,27 @@
       },
       "comment" : "Name of the sound to be played when the alarm is set to \"Bright Alarm\"."
     },
+    "Bryce" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bryce"
+          }
+        }
+      },
+      "comment" : "Name of a spoken alert voice."
+    },
+    "Build" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Derleme"
+          }
+        }
+      }
+    },
     "Build Number" : {
       "localizations" : {
         "tr" : {
@@ -5443,6 +6281,17 @@
       },
       "comment" : "Enable Dynamic ISF",
       "extractionState" : "manual"
+    },
+    "Calculated from glucose readings in the selected period. Short periods and gaps in sensor data can make the score less representative." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seçili dönemdeki glukoz ölçümlerinden hesaplanır. Kısa dönemler ve sensör verisindeki boşluklar puanı daha az temsil edici yapabilir."
+          }
+        }
+      },
+      "comment" : "Explains that GRI uses readings from the selected period and may be less representative for short periods or incomplete data."
     },
     "Calculated Ratio" : {
       "localizations" : {
@@ -5708,6 +6557,16 @@
         }
       },
       "extractionState" : "manual"
+    },
+    "Carb Ratio" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karbonhidrat Oranı"
+          }
+        }
+      }
     },
     "Carb Ratio (%@)" : {
       "localizations" : {
@@ -6033,6 +6892,16 @@
         }
       }
     },
+    "CGM Logs" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CGM Günlükleri"
+          }
+        }
+      }
+    },
     "CGM noise level too high: %lld." : {
       "localizations" : {
         "tr" : {
@@ -6085,6 +6954,17 @@
           }
         }
       }
+    },
+    "CGM: %@ · Pump: %@ · iPhone: %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CGM: %@ · Pompa: %@ · iPhone: %@"
+          }
+        }
+      },
+      "comment" : "PDF export header line listing the CGM, pump, and iPhone model in use. Arguments: CGM name, pump name, iPhone model name."
     },
     "Change CR" : {
       "localizations" : {
@@ -6164,6 +7044,26 @@
       },
       "comment" : "Format string for the action string on pod status page when pod expired. (1: service time remaining)",
       "extractionState" : "manual"
+    },
+    "Change Screenshots" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ekran Görüntülerini Değiştir"
+          }
+        }
+      }
+    },
+    "Changes the size of the current glucose reading and its trend arrow on the Simple Lock Screen widget. The delta and the time of the last reading are not affected." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basit Kilit Ekranı widget'ındaki güncel glukoz ölçümünün ve eğilim okunun boyutunu değiştirir. Fark ve son ölçümün zamanı etkilenmez."
+          }
+        }
+      }
     },
     "Chapter %1$d of %2$d, %3$@" : {
       "localizations" : {
@@ -6340,12 +7240,54 @@
         }
       }
     },
+    "Choose how far back the statistics panel on the home screen looks. The full statistics view opens on the same time span.\n\nToday: from midnight until now.\n\nLast 24 Hours: the past 24 hours.\n\nLast 7 Days: the past 7 days.\n\nLast Month: the past month.\n\nLast 3 Months: the past 3 months.\n\nThe panel's wording follows your choice, for example \"Time in Range last 7 days\"." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ana ekrandaki istatistik panelinin ne kadar geriye bakacağını seçin. Tam istatistik görünümü aynı zaman aralığıyla açılır.\n\nBugün: gece yarısından şimdiye kadar.\n\nSon 24 Saat: geçen 24 saat.\n\nSon 7 Gün: geçen 7 gün.\n\nSon Ay: geçen ay.\n\nSon 3 Ay: geçen 3 ay.\n\nPanelin ifadesi seçiminize uyar, örneğin \"Hedef Aralıkta Süre son 7 gün\"."
+          }
+        }
+      }
+    },
     "Choose if you only want to use a datafield and no supported watchface!" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Desteklenen bir saat kadranı olmadan yalnızca veri alanı kullanmak istiyorsanız bunu seçin!"
+          }
+        }
+      }
+    },
+    "Choose the preferred lower threshold for Time in Range statistics across all charts and displays. This applies to both Time in Range (TIR, upper threshold of %@) and Time in Tight Range (TITR, upper threshold of %@)." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tüm grafik ve görünümlerde Hedef Aralıkta Süre istatistikleri için tercih edilen alt eşiği seçin. Bu, hem Hedef Aralıkta Süre (TIR, üst eşik %@) hem de Dar Aralıkta Geçen Süre (TITR, üst eşik %@) için geçerlidir."
+          }
+        }
+      },
+      "comment" : "Explains that the lower threshold applies to both TIR and TITR"
+    },
+    "Choose the preferred lower threshold for Time in Range statistics." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hedef Aralıkta Süre istatistikleri için tercih edilen alt eşiği seçin."
+          }
+        }
+      },
+      "comment" : "Short description of the lower range threshold setting."
+    },
+    "Choose the time span the home statistics panel covers." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ana ekran istatistik panelinin kapsadığı zaman aralığını seçin."
           }
         }
       }
@@ -6422,6 +7364,16 @@
         }
       },
       "extractionState" : "stale"
+    },
+    "Choose what the statistics panel on the home screen shows by default. Tapping the panel always opens the full statistics view.\n\nTime in Range: your time in range percentage with a glucose distribution bar.\n\nDistribution Bar Only: just the glucose distribution bar, without the percentage.\n\nAverages: your average glucose and GMI (Glucose Management Index).\n\nHide Statistics: shows no data at all, just a \"View Statistics\" shortcut.\n\nThe numbers cover the time span set in Home Statistics Range." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ana ekrandaki istatistik panelinin varsayılan olarak ne göstereceğini seçin. Panele dokunmak her zaman tam istatistik görünümünü açar.\n\nHedef Aralıkta Süre: glukoz dağılım çubuğuyla birlikte hedef aralıkta süre yüzdeniz.\n\nYalnızca Dağılım Çubuğu: yüzde olmadan yalnızca glukoz dağılım çubuğu.\n\nOrtalamalar: ortalama glukozunuz ve GMI (Glukoz Yönetim İndeksi).\n\nİstatistikleri Gizle: hiç veri göstermez, yalnızca bir \"İstatistikleri Görüntüle\" kısayolu.\n\nSayılar, Ana Ekran İstatistik Aralığı'nda ayarlanan zaman aralığını kapsar."
+          }
+        }
+      }
     },
     "Choose whether or not to display one or both X- and Y-Axis grid lines." : {
       "localizations" : {
@@ -6570,12 +7522,32 @@
         }
       }
     },
+    "COB %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "COB %@"
+          }
+        }
+      }
+    },
     "COBpredBG" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "COBpredBG"
+          }
+        }
+      }
+    },
+    "Collapsed" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daraltıldı"
           }
         }
       }
@@ -6610,6 +7582,39 @@
         }
       }
     },
+    "Color: the glucose number uses the same colors as the Trio app on your iPhone.\n\nMonochrome: the glucose number is white. This can be easier to read in the dark.\n\nThe ring and the chart line always keep their colors. Small text, like the trend arrow, is always white." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Renkli: glukoz sayısı, iPhone'unuzdaki Trio uygulamasıyla aynı renkleri kullanır.\n\nTek Renk: glukoz sayısı beyazdır. Bu, karanlıkta okumayı kolaylaştırabilir.\n\nHalka ve grafik çizgisi renklerini her zaman korur. Eğilim oku gibi küçük metinler her zaman beyazdır."
+          }
+        }
+      },
+      "comment" : "The description of the color mode setting for watch complications."
+    },
+    "Combined score" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birleşik puan"
+          }
+        }
+      },
+      "comment" : "Sum of the weighted GRI components before applying the cap."
+    },
+    "Coming soon" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çok yakında"
+          }
+        }
+      },
+      "comment" : "A label that appears in the \"Coming soon\" section of the export menu."
+    },
     "Coming soon." : {
       "localizations" : {
         "tr" : {
@@ -6641,6 +7646,26 @@
         }
       },
       "comment" : "Display name for the Garmin watchface setting option for the Connect IQ watch app."
+    },
+    "Complication Previews" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Komplikasyon Önizlemeleri"
+          }
+        }
+      }
+    },
+    "Complication Settings" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Komplikasyon Ayarları"
+          }
+        }
+      }
     },
     "Cone" : {
       "localizations" : {
@@ -6992,6 +8017,16 @@
       },
       "extractionState" : "manual"
     },
+    "Contact" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İletişim"
+          }
+        }
+      }
+    },
     "Contact Image" : {
       "localizations" : {
         "tr" : {
@@ -7096,6 +8131,16 @@
         }
       }
     },
+    "Copy ID" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kimliği Kopyala"
+          }
+        }
+      }
+    },
     "Copy JSON" : {
       "localizations" : {
         "tr" : {
@@ -7122,6 +8167,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sürüm bilgisini kopyala"
+          }
+        }
+      }
+    },
+    "Corner Label" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Köşe Etiketi"
+          }
+        }
+      }
+    },
+    "Corner Label is the curved text on Trio Glucose corner slots." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Köşe Etiketi, Trio Glukoz köşe alanlarındaki kavisli metindir."
           }
         }
       }
@@ -7157,6 +8222,27 @@
         }
       }
     },
+    "Could not prepare logs" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Günlükler hazırlanamadı"
+          }
+        }
+      }
+    },
+    "Could not render the PDF content." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF içeriği oluşturulamadı."
+          }
+        }
+      },
+      "comment" : "Error message when rendering the PDF content fails."
+    },
     "Could not save the change." : {
       "localizations" : {
         "tr" : {
@@ -7167,6 +8253,26 @@
         }
       },
       "comment" : "Adjustment could not be saved"
+    },
+    "Couldn't Delete Report" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapor Silinemedi"
+          }
+        }
+      }
+    },
+    "Couldn't Send Report" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapor Gönderilemedi"
+          }
+        }
+      }
     },
     "Count" : {
       "localizations" : {
@@ -7231,6 +8337,16 @@
       },
       "extractionState" : "manual"
     },
+    "Creates one file you can send when asking for help." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yardım isterken gönderebileceğiniz tek bir dosya oluşturur."
+          }
+        }
+      }
+    },
     "Critical" : {
       "localizations" : {
         "tr" : {
@@ -7241,6 +8357,16 @@
         }
       },
       "comment" : "Name of the critical alarm sound."
+    },
+    "Critical Alerts on Watch" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saatte Kritik Uyarılar"
+          }
+        }
+      }
     },
     "Crying" : {
       "localizations" : {
@@ -7369,6 +8495,16 @@
       },
       "extractionState" : "manual"
     },
+    "Curved text on Trio Glucose corner slots." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio Glukoz köşe alanlarındaki kavisli metin."
+          }
+        }
+      }
+    },
     "Custom" : {
       "localizations" : {
         "tr" : {
@@ -7476,6 +8612,17 @@
         }
       },
       "comment" : "Abbreviation for day"
+    },
+    "Daily" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Günlük"
+          }
+        }
+      },
+      "comment" : "A full-word name for a daily stat."
     },
     "Daily glucose distribution chart" : {
       "localizations" : {
@@ -8096,6 +9243,16 @@
         }
       }
     },
+    "Default: Large" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Varsayılan: Büyük"
+          }
+        }
+      }
+    },
     "Default: OFF" : {
       "localizations" : {
         "tr" : {
@@ -8366,6 +9523,16 @@
         }
       }
     },
+    "Delete %@?" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ silinsin mi?"
+          }
+        }
+      }
+    },
     "Delete Alarm" : {
       "localizations" : {
         "tr" : {
@@ -8503,6 +9670,46 @@
       "comment" : "Delete preset temp target",
       "extractionState" : "manual"
     },
+    "Delete Profile" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profili Sil"
+          }
+        }
+      }
+    },
+    "Delete Report" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raporu Sil"
+          }
+        }
+      }
+    },
+    "Delete Report?" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapor Silinsin mi?"
+          }
+        }
+      }
+    },
+    "Delete Scheduled Switch" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamanlanmış Geçişi Sil"
+          }
+        }
+      }
+    },
     "Delete Selected Preset" : {
       "localizations" : {
         "tr" : {
@@ -8524,6 +9731,17 @@
         }
       }
     },
+    "Delete the report preset \"%@\"?" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\"%@\" rapor ön ayarı silinsin mi?"
+          }
+        }
+      },
+      "comment" : "Delete confirmation title for report presets"
+    },
     "Delete the Temp Target Preset \"%@\"?" : {
       "localizations" : {
         "tr" : {
@@ -8541,6 +9759,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Varyantı Sil"
+          }
+        }
+      }
+    },
+    "Deleting" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siliniyor"
+          }
+        }
+      }
+    },
+    "Deleting a report removes it and its files from the Trio team's server." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bir raporu silmek, raporu ve dosyalarını Trio ekibinin sunucusundan kaldırır."
           }
         }
       }
@@ -8603,6 +9841,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kullanıcı arayüzü ayarlarınıza bağlı olarak bu, sabit (kırmızı, yeşil, turuncu) veya dinamik (tam renk tayfı) bir renk şemasıyla gösterilebilir."
+          }
+        }
+      }
+    },
+    "Describe what happened and what you expected" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ne olduğunu ve ne beklediğinizi açıklayın"
           }
         }
       }
@@ -8905,6 +10153,16 @@
         }
       }
     },
+    "Discord Name" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Discord Adı"
+          }
+        }
+      }
+    },
     "Dismiss" : {
       "localizations" : {
         "tr" : {
@@ -9168,6 +10426,16 @@
       "comment" : "Description for Display Loop statistics",
       "extractionState" : "manual"
     },
+    "Displays real-time glucose readings from your CGM that were smoothed using the Savitzky-Golay filter. The displayed glucose readings may not match the actual readings from your CGM." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CGM'inizden gelen gerçek zamanlı glukoz ölçümlerini Savitzky-Golay filtresiyle yumuşatılmış olarak gösterir. Gösterilen glukoz ölçümleri, CGM'inizin gerçek ölçümleriyle eşleşmeyebilir."
+          }
+        }
+      }
+    },
     "Displays real-time glucose readings from your CGM. Depending on your user interface settings, this may be displayed in a static (red, green, orange) or dynamic (full color spectrum) coloring scheme." : {
       "localizations" : {
         "tr" : {
@@ -9355,6 +10623,16 @@
         }
       }
     },
+    "Drag a widget to move it. Drag one up from Available Widgets to add it, or drop it back onto the list to remove it." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bir widget'ı taşımak için sürükleyin. Eklemek için Kullanılabilir Widget'lar listesinden yukarı sürükleyin, kaldırmak için listeye geri bırakın."
+          }
+        }
+      }
+    },
     "Drives the outer-ring + tag on the home screen's glucose bobble." : {
       "localizations" : {
         "tr" : {
@@ -9487,6 +10765,17 @@
         }
       }
     },
+    "Dynamic ISF: %@ · SMB: %@ · UAM: %@ · Closed Loop: %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dinamik ISF: %@ · SMB: %@ · UAM: %@ · Kapalı Döngü: %@"
+          }
+        }
+      },
+      "comment" : "PDF export header line listing whether Dynamic ISF, SMB, UAM, and Closed Loop are enabled/active. Arguments: “On”/“Off” for each."
+    },
     "Dynamic ISF/CR" : {
       "localizations" : {
         "tr" : {
@@ -9570,6 +10859,27 @@
         }
       }
     },
+    "Each scheduled switch needs its own id." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Her zamanlanmış geçişin kendi kimliği olmalıdır."
+          }
+        }
+      }
+    },
+    "Eating now" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Şimdi yiyorum"
+          }
+        }
+      },
+      "comment" : "Text for the \"Eating now\" button on the meal-time reminder countdown alert."
+    },
     "Edge" : {
       "localizations" : {
         "tr" : {
@@ -9586,6 +10896,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Düzenle"
+          }
+        }
+      }
+    },
+    "Edit %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Düzenle"
           }
         }
       }
@@ -9664,6 +10984,27 @@
         }
       }
     },
+    "Electronic" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elektronik"
+          }
+        }
+      },
+      "comment" : "Themed alarm sound catalog for electronic sounds."
+    },
+    "Email" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "E-posta"
+          }
+        }
+      }
+    },
     "Emoji or short text" : {
       "localizations" : {
         "tr" : {
@@ -9684,6 +11025,16 @@
         }
       },
       "extractionState" : "manual"
+    },
+    "Empty widget slot" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boş widget alanı"
+          }
+        }
+      }
     },
     "Enable" : {
       "localizations" : {
@@ -9830,6 +11181,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Live Activity'yi Etkinleştir"
+          }
+        }
+      }
+    },
+    "Enable Meal-Time Reminder Option" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yemek Zamanı Hatırlatıcısı Seçeneğini Etkinleştir"
           }
         }
       }
@@ -10014,6 +11375,16 @@
         }
       }
     },
+    "Enable uploading of sensor errors and other CGM states to Nightscout as notes." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sensör hatalarının ve diğer CGM durumlarının Nightscout'a not olarak yüklenmesini etkinleştirin."
+          }
+        }
+      }
+    },
     "Enabled" : {
       "localizations" : {
         "tr" : {
@@ -10163,6 +11534,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bu özelliği etkinleştirmek, bolus onaylarken dijital tacı çevirmeniz gereken tur sayısını azaltır."
+          }
+        }
+      }
+    },
+    "Enabling this option adds a \"Remind Me to Eat\" row to the bolus calculator. When enabled for a meal, it lets you set a timer based on your configured presets." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu seçeneği etkinleştirmek bolus hesaplayıcıya bir \"Yemeyi Hatırlat\" satırı ekler. Bir öğün için etkinleştirildiğinde, yapılandırdığınız ön ayarlara göre bir zamanlayıcı kurmanıza olanak tanır."
           }
         }
       }
@@ -10345,6 +11726,26 @@
         }
       }
     },
+    "Enter a name for the new profile." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni profil için bir ad girin."
+          }
+        }
+      }
+    },
+    "Enter a new name for the profile." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil için yeni bir ad girin."
+          }
+        }
+      }
+    },
     "Enter Meal Preset Name" : {
       "localizations" : {
         "tr" : {
@@ -10437,6 +11838,17 @@
         }
       }
     },
+    "Entry expired after 2 minutes. Nothing was sent. Please enter it again." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Girdi 2 dakika sonra zaman aşımına uğradı. Hiçbir şey gönderilmedi. Lütfen yeniden girin."
+          }
+        }
+      },
+      "comment" : "Watch message when a carbs or bolus entry was too old to send"
+    },
     "Error" : {
       "localizations" : {
         "tr" : {
@@ -10489,6 +11901,17 @@
           }
         }
       }
+    },
+    "Error! Bolus amount must be greater than 0 U." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hata! Bolus miktarı 0 U'dan büyük olmalıdır."
+          }
+        }
+      },
+      "comment" : "Error message when a bolus of zero or less is requested"
     },
     "Error! Bolus cancellation failed with error: %@" : {
       "localizations" : {
@@ -10667,6 +12090,17 @@
       "comment" : "Headline \"Exercise Mode\"",
       "extractionState" : "manual"
     },
+    "Expanded" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genişletildi"
+          }
+        }
+      },
+      "comment" : "A description of the expanded state of a section."
+    },
     "Experimental" : {
       "localizations" : {
         "tr" : {
@@ -10702,6 +12136,17 @@
       "comment" : "Label text for expiration reminder default row",
       "extractionState" : "manual"
     },
+    "Export" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dışa Aktar"
+          }
+        }
+      },
+      "comment" : "A button that triggers the export of a PDF."
+    },
     "Export Categories" : {
       "localizations" : {
         "tr" : {
@@ -10731,6 +12176,17 @@
           }
         }
       }
+    },
+    "Export Failed" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dışa Aktarma Başarısız"
+          }
+        }
+      },
+      "comment" : "The title of an alert that appears when an error occurs while exporting a PDF."
     },
     "Export failed: %@" : {
       "localizations" : {
@@ -10764,6 +12220,17 @@
       },
       "extractionState" : "manual"
     },
+    "Export PDF" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF Olarak Dışa Aktar"
+          }
+        }
+      },
+      "comment" : "The title of the export PDF menu."
+    },
     "Export Settings" : {
       "localizations" : {
         "tr" : {
@@ -10796,6 +12263,39 @@
       },
       "comment" : "Title string for BeepPreference.extended",
       "extractionState" : "manual"
+    },
+    "Extended (%@)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genişletilmiş (%@)"
+          }
+        }
+      },
+      "comment" : "Extended lower threshold for TIR and TITR statistics"
+    },
+    "Extended Lower Threshold" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genişletilmiş Alt Eşik"
+          }
+        }
+      },
+      "comment" : "Search term for the extended lower range threshold setting."
+    },
+    "Extended:" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Genişletilmiş:"
+          }
+        }
+      },
+      "comment" : "Heading for the extended lower range threshold description."
     },
     "External" : {
       "localizations" : {
@@ -10848,6 +12348,17 @@
           }
         }
       }
+    },
+    "Extra Large" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Çok Büyük"
+          }
+        }
+      },
+      "comment" : "Live Activity glucose reading font size"
     },
     "Extracting calibrationdata from sensor" : {
       "localizations" : {
@@ -11039,6 +12550,17 @@
         }
       }
     },
+    "Failed to write PDF file: %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PDF dosyası yazılamadı: %@"
+          }
+        }
+      },
+      "comment" : "A description of an error that might occur when exporting a view as a PDF. The argument is the error describing the underlying failure."
+    },
     "falling" : {
       "localizations" : {
         "tr" : {
@@ -11226,6 +12748,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "NS Care Portal Verilerini Al"
+          }
+        }
+      }
+    },
+    "Fill in any of these so the team can follow up with you." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ekibin sizinle iletişime geçebilmesi için bunlardan herhangi birini doldurun."
           }
         }
       }
@@ -11459,6 +12991,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Çoğu kullanıcı için, tutarlı bazal verme ve döngü hesaplaması sağlamak amacıyla bunun KAPALI bırakılması önerilir. Bu seçenek etkin olursa, saatin son 5 dakikasında döngüler atlanır."
+          }
+        }
+      }
+    },
+    "For simplicity reasons, oref's various forecast curves are displayed as a \"Cone of Uncertainty\" that depicts a possible, forecasted range of future glucose fluctuation based on the current data and the algorithm's result." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basitlik adına, oref'in çeşitli tahmin eğrileri; mevcut verilere ve algoritmanın sonucuna dayanarak gelecekteki olası glukoz dalgalanma aralığını gösteren bir \"Belirsizlik Konisi\" olarak görüntülenir."
           }
         }
       }
@@ -11800,6 +13342,28 @@
         }
       }
     },
+    "Generated %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ tarihinde oluşturuldu"
+          }
+        }
+      },
+      "comment" : "A label that shows the date and time when the report was generated."
+    },
+    "Generated by Trio" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio tarafından oluşturuldu"
+          }
+        }
+      },
+      "comment" : "The name of the app."
+    },
     "Get Started" : {
       "localizations" : {
         "tr" : {
@@ -11831,6 +13395,16 @@
       },
       "comment" : "Accessibility: battery severity\nAccessibility: reservoir severity"
     },
+    "GitHub Username" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub Kullanıcı Adı"
+          }
+        }
+      }
+    },
     "Give Apple Health Write Permissions" : {
       "localizations" : {
         "tr" : {
@@ -11840,6 +13414,17 @@
           }
         }
       }
+    },
+    "Glass Bell" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cam Çan"
+          }
+        }
+      },
+      "comment" : "Name of a sound that plays when a glass bell is rung."
     },
     "Glossary" : {
       "localizations" : {
@@ -11905,6 +13490,28 @@
       },
       "comment" : "Accessibility: chart summary"
     },
+    "Glucose and Trend" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glukoz ve Eğilim"
+          }
+        }
+      },
+      "comment" : "Live Activity widget icon label for Glucose and Trend in the default text color"
+    },
+    "Glucose and Trend (Colored)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glukoz ve Eğilim (Renkli)"
+          }
+        }
+      },
+      "comment" : "Live Activity widget icon label for Glucose and Trend in the glucose color"
+    },
     "Glucose and Trend, no Delta" : {
       "localizations" : {
         "tr" : {
@@ -11916,6 +13523,17 @@
       },
       "comment" : "Live Activity widget icon label for Glucose and Trend, no Delta",
       "extractionState" : "stale"
+    },
+    "Glucose and trend. Small Line sits under the glucose on circular slots, Corner Label on corners." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glukoz ve eğilim. Dairesel alanlarda Küçük Satır glukozun altında, köşelerde Köşe Etiketi yer alır."
+          }
+        }
+      },
+      "comment" : "Description of the glucose watch complication"
     },
     "Glucose App Badge" : {
       "localizations" : {
@@ -12114,6 +13732,17 @@
         }
       }
     },
+    "Glucose inside a ring that fills from low to high. Rectangular slots add Small Line, IOB and COB." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Düşükten yükseğe dolan bir halka içinde glukoz. Dikdörtgen alanlar Küçük Satır, IOB ve COB ekler."
+          }
+        }
+      },
+      "comment" : "Description of the glucose ring watch complication"
+    },
     "Glucose is stale for calibration" : {
       "localizations" : {
         "tr" : {
@@ -12155,6 +13784,26 @@
       },
       "extractionState" : "manual"
     },
+    "Glucose number in color or in white." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glukoz değeri renkli veya beyaz."
+          }
+        }
+      }
+    },
+    "Glucose on the Watch" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saatte Glukoz"
+          }
+        }
+      }
+    },
     "Glucose out of range: %@." : {
       "localizations" : {
         "tr" : {
@@ -12181,6 +13830,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Glukoz Ölçümü"
+          }
+        }
+      }
+    },
+    "Glucose Reading Font" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glukoz Ölçümü Yazı Tipi"
           }
         }
       }
@@ -12269,6 +13928,16 @@
         }
       }
     },
+    "Glucose Targets: each entry needs a start time, a low and a high value." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glukoz Hedefleri: her girişin bir başlangıç saati, bir düşük ve bir yüksek değeri olmalı."
+          }
+        }
+      }
+    },
     "Glucose trace WILL NOT be affected by any insulin or carb entries." : {
       "localizations" : {
         "tr" : {
@@ -12342,6 +14011,17 @@
       },
       "extractionState" : "manual"
     },
+    "Glucose, the Small Line and IOB next to the last three hours of readings. Rectangular slots only." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Son üç saatin ölçümlerinin yanında glukoz, Küçük Satır ve IOB. Yalnızca dikdörtgen alanlar."
+          }
+        }
+      },
+      "comment" : "Description of the glucose chart watch complication"
+    },
     "Glucose, Trend, Delta" : {
       "localizations" : {
         "tr" : {
@@ -12352,6 +14032,39 @@
         }
       },
       "comment" : "Live Activity widget icon label for Glucose, Trend, Delta"
+    },
+    "Glucose, Trend, Delta (Colored)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glukoz, Eğilim, Fark (Renkli)"
+          }
+        }
+      },
+      "comment" : "Live Activity widget icon label for Glucose, Trend, Delta in the glucose color"
+    },
+    "Glucose, Trend, Delta (Double Width, Colored)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glukoz, Eğilim, Fark (Çift Genişlik, Renkli)"
+          }
+        }
+      },
+      "comment" : "Live Activity widget icon label for the double-width Glucose, Trend, Delta item in the glucose color"
+    },
+    "Glucose, Trend, Delta (Double Width)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glukoz, Eğilim, Fark (Çift Genişlik)"
+          }
+        }
+      },
+      "comment" : "Live Activity widget icon label for the double-width Glucose, Trend, Delta item in the default text color"
     },
     "Glucose: %@" : {
       "localizations" : {
@@ -12364,6 +14077,28 @@
       },
       "comment" : "Glucose: %@",
       "extractionState" : "manual"
+    },
+    "Glycemia Risk Index" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glisemi Risk İndeksi"
+          }
+        }
+      },
+      "comment" : "The title of the screen that shows the Glycemia Risk Index."
+    },
+    "Glycemia Risk Index combines low and high glucose exposure into a score from 0 to 100. Lower scores indicate less glycemic risk." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glisemi Risk İndeksi, düşük ve yüksek glukoza maruziyeti 0 ile 100 arasında tek bir puanda birleştirir. Düşük puan daha az glisemik risk anlamına gelir."
+          }
+        }
+      },
+      "comment" : "A description of how the Glycemia Risk Index (GRI) is calculated."
     },
     "GMI" : {
       "localizations" : {
@@ -12385,6 +14120,17 @@
         }
       },
       "comment" : "Dismiss button for Quick-Pick Treatments info sheet\nDismiss button for the release notes sheet"
+    },
+    "Grace period" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ek süre"
+          }
+        }
+      },
+      "comment" : "Text displayed in a notification when a sensor is in the grace period."
     },
     "Gradient Purple = As readings approach and exceed above target, they become more purple." : {
       "localizations" : {
@@ -12471,6 +14217,39 @@
         }
       }
     },
+    "GRI" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GRI"
+          }
+        }
+      },
+      "comment" : "The title of the \"Glycemia Risk Index\" button."
+    },
+    "GRI risk grid, zone %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GRI risk ızgarası, bölge %@"
+          }
+        }
+      },
+      "comment" : "An element that visually represents the GRI risk grid, with the current risk zone highlighted."
+    },
+    "GRI uses fixed glucose thresholds, regardless of your target range or display units." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GRI, hedef aralığınızdan veya gösterim biriminizden bağımsız olarak sabit glukoz eşikleri kullanır."
+          }
+        }
+      },
+      "comment" : "A description of how the GRI calculates its score."
+    },
     "h" : {
       "localizations" : {
         "tr" : {
@@ -12504,6 +14283,17 @@
         }
       }
     },
+    "Hard Saw Wave" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sert Testere Dalgası"
+          }
+        }
+      },
+      "comment" : "Name of the hard saw wave sound."
+    },
     "Hardware" : {
       "localizations" : {
         "tr" : {
@@ -12514,6 +14304,39 @@
         }
       },
       "extractionState" : "manual"
+    },
+    "Hardware in use" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kullanılan donanım"
+          }
+        }
+      },
+      "comment" : "PDF export header section label for the hardware (CGM, pump, phone) in use."
+    },
+    "Harp" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arp"
+          }
+        }
+      },
+      "comment" : "Name of the harp sound."
+    },
+    "Harsh" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sert"
+          }
+        }
+      },
+      "comment" : "Display name for a level of alarm urgency."
     },
     "Has to be > 0 and <= 1.\nDefault is 0.65 (65 %) * TDD. The rest will be from average of total data (up to 14 days) of all TDD calculations (35 %). To only use past 24 hours, set this to 1.\n\nTo avoid sudden fluctuations, for instance after a big meal, an average of the past 2 hours of TDD calculations is used instead of just the current TDD (past 24 hours at this moment)." : {
       "localizations" : {
@@ -12858,6 +14681,16 @@
         }
       }
     },
+    "Home Statistics Range" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ana Ekran İstatistik Aralığı"
+          }
+        }
+      }
+    },
     "Home View Button Panel " : {
       "localizations" : {
         "tr" : {
@@ -12957,6 +14790,16 @@
       },
       "extractionState" : "manual"
     },
+    "How far back?" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ne kadar geriye?"
+          }
+        }
+      }
+    },
     "How it Works" : {
       "localizations" : {
         "tr" : {
@@ -13040,6 +14883,60 @@
         }
       }
     },
+    "Hyperglycemia component" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiperglisemi bileşeni"
+          }
+        }
+      },
+      "comment" : "A label describing the hyperglycemia component of the GRI calculation."
+    },
+    "Hyperglycemia Component (%)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiperglisemi Bileşeni (%)"
+          }
+        }
+      },
+      "comment" : "The vertical axis label in the GRI risk grid."
+    },
+    "Hypoglycemia %@, hyperglycemia %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hipoglisemi %@, hiperglisemi %@"
+          }
+        }
+      }
+    },
+    "Hypoglycemia component" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hipoglisemi bileşeni"
+          }
+        }
+      },
+      "comment" : "A label describing one of the components of the Glycemia Risk Index."
+    },
+    "Hypoglycemia Component (%)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hipoglisemi Bileşeni (%)"
+          }
+        }
+      },
+      "comment" : "The horizontal axis label in the GRI risk grid."
+    },
     "I understand! Proceed" : {
       "localizations" : {
         "tr" : {
@@ -13077,6 +14974,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Etkin bir geçersiz kılma ön ayarı düzenlenirse, değişiklikler o anda çalışan geçersiz kılmaya da uygulanır. Ancak doğrudan çalışan geçersiz kılmayı düzenlerseniz, ön ayar değişmeden kalır."
+          }
+        }
+      }
+    },
+    "If carb entries decay too slowly, it is possible to set a lower than default setting. But this should typically be addressed by tuning ISF and CR settings instead, which in combination determines the rate of carb decay." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karbonhidrat girişleri çok yavaş azalıyorsa varsayılandan daha düşük bir değer ayarlanabilir. Ancak bu genellikle, birlikte karbonhidrat azalma hızını belirleyen ISF ve CR ayarlarının ince ayarıyla çözülmelidir."
           }
         }
       }
@@ -13397,6 +15304,17 @@
       },
       "extractionState" : "manual"
     },
+    "Important settings" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Önemli ayarlar"
+          }
+        }
+      },
+      "comment" : "PDF export header section label for key algorithm settings (Dynamic ISF, SMB, UAM, Closed Loop)."
+    },
     "Important: Autosens Min and Autosens Max do not affect Temp Targets in the same way. Autosens Max limits how much insulin can be increased, but Autosens Min does not remove the 15% minimum when insulin is reduced." : {
       "localizations" : {
         "tr" : {
@@ -13473,12 +15391,33 @@
         }
       }
     },
+    "Include" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dahil Edilecekler"
+          }
+        }
+      },
+      "comment" : "A heading for the list of charts to include in the report."
+    },
     "Include IOB & COB in the calendar event data." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Takvim etkinliği verilerine IOB ve COB değerlerini ekleyin."
+          }
+        }
+      }
+    },
+    "Includes glucose, insulin, carbs and your settings. Passwords and serial numbers are removed." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glukoz, insülin, karbonhidrat ve ayarlarınızı içerir. Parolalar ve seri numaraları kaldırılır."
           }
         }
       }
@@ -13641,6 +15580,38 @@
       "comment" : "Insulin curve",
       "extractionState" : "manual"
     },
+    "Insulin delivery is suspended. Resume delivery before changing the basal rates." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İnsülin verme duraklatıldı. Bazal hızları değiştirmeden önce insülin vermeyi sürdürün."
+          }
+        }
+      }
+    },
+    "Insulin doses will be decreased by %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İnsülin dozları %@ azaltılacak."
+          }
+        }
+      },
+      "comment" : "Adjustment footer; the value is a percentage, e.g. 20%"
+    },
+    "Insulin doses will be increased by %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İnsülin dozları %@ artırılacak."
+          }
+        }
+      },
+      "comment" : "Adjustment footer; the value is a percentage, e.g. 20%"
+    },
     "Insulin Limit Reached" : {
       "localizations" : {
         "tr" : {
@@ -13691,6 +15662,17 @@
           }
         }
       }
+    },
+    "Insulin on board first, with COB and glucose alongside. Fixed layout; only Mark Stale After applies." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Önce aktif insülin, yanında COB ve glukoz. Sabit düzen; yalnızca Bayat Sayma Süresi uygulanır."
+          }
+        }
+      },
+      "comment" : "Description of the insulin on board watch complication"
     },
     "Insulin Peak Time" : {
       "localizations" : {
@@ -13917,6 +15899,16 @@
       "comment" : "Invalid Sensor Detected",
       "extractionState" : "manual"
     },
+    "Invalid start time %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçersiz başlangıç saati %@."
+          }
+        }
+      }
+    },
     "Invalid URL" : {
       "localizations" : {
         "tr" : {
@@ -13927,6 +15919,16 @@
         }
       },
       "extractionState" : "manual"
+    },
+    "Invalid value %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçersiz değer %@."
+          }
+        }
+      }
     },
     "IOB" : {
       "localizations" : {
@@ -13948,6 +15950,26 @@
         }
       }
     },
+    "IOB %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IOB %@"
+          }
+        }
+      }
+    },
+    "IOB %@ · COB %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IOB %@ · COB %@"
+          }
+        }
+      }
+    },
     "IOBpredBG" : {
       "localizations" : {
         "tr" : {
@@ -13957,6 +15979,37 @@
           }
         }
       }
+    },
+    "iOS Version" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iOS Sürümü"
+          }
+        }
+      }
+    },
+    "iPhone Model" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone Modeli"
+          }
+        }
+      }
+    },
+    "iPhone not reachable. Nothing was sent." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone'a erişilemiyor. Hiçbir şey gönderilmedi."
+          }
+        }
+      },
+      "comment" : "Watch message when a request could not be sent to the phone"
     },
     "is running" : {
       "localizations" : {
@@ -14070,6 +16123,26 @@
         }
       }
     },
+    "Its profile was not imported." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profili içe aktarılmadı."
+          }
+        }
+      }
+    },
+    "Its Widget Configuration lets you set the size of the glucose reading." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Widget Yapılandırması, glukoz ölçümünün boyutunu ayarlamanıza olanak tanır."
+          }
+        }
+      }
+    },
     "Just be aware: if you force quit the app before finishing onboarding, your progress will not be saved." : {
       "localizations" : {
         "tr" : {
@@ -14100,6 +16173,17 @@
         }
       }
     },
+    "Large" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Büyük"
+          }
+        }
+      },
+      "comment" : "Live Activity glucose reading font size"
+    },
     "Largest basal rate allowed." : {
       "localizations" : {
         "tr" : {
@@ -14119,6 +16203,82 @@
           }
         }
       }
+    },
+    "Last 3 Days" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Son 3 Gün"
+          }
+        }
+      }
+    },
+    "last 3 months" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "son 3 ay"
+          }
+        }
+      },
+      "comment" : "Stats banner scope"
+    },
+    "Last 3 Months" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Son 3 Ay"
+          }
+        }
+      },
+      "comment" : "Home stats panel range option"
+    },
+    "last 7 days" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "son 7 gün"
+          }
+        }
+      },
+      "comment" : "Stats banner scope"
+    },
+    "Last 7 Days" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Son 7 Gün"
+          }
+        }
+      },
+      "comment" : "Home stats panel range option"
+    },
+    "last 24 hours" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "son 24 saat"
+          }
+        }
+      },
+      "comment" : "Stats banner scope"
+    },
+    "Last 24 Hours" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Son 24 Saat"
+          }
+        }
+      },
+      "comment" : "Home stats panel range option"
     },
     "Last Blood Sugar prediction" : {
       "localizations" : {
@@ -14141,6 +16301,17 @@
         }
       },
       "comment" : "Accessibility: device age"
+    },
+    "Last loop" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Son döngü"
+          }
+        }
+      },
+      "comment" : "A label displayed under the time of the last loop."
     },
     "last loop %@" : {
       "localizations" : {
@@ -14205,6 +16376,28 @@
         }
       },
       "extractionState" : "manual"
+    },
+    "last month" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "son ay"
+          }
+        }
+      },
+      "comment" : "Stats banner scope"
+    },
+    "Last Month" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Son Ay"
+          }
+        }
+      },
+      "comment" : "Home stats panel range option"
     },
     "Last run" : {
       "localizations" : {
@@ -14308,6 +16501,17 @@
           }
         }
       }
+    },
+    "less than a minute" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bir dakikadan az"
+          }
+        }
+      },
+      "comment" : "Accessibility: a duration under one minute"
     },
     "less than a minute ago" : {
       "localizations" : {
@@ -14626,6 +16830,16 @@
       },
       "extractionState" : "manual"
     },
+    "Lock Screen widget preview" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kilit Ekranı widget önizlemesi"
+          }
+        }
+      }
+    },
     "Lock Screen Widget Style" : {
       "localizations" : {
         "tr" : {
@@ -14833,6 +17047,60 @@
         }
       },
       "comment" : "Long-press the + button on the home screen to enact a quick-pick treatment."
+    },
+    "Loop" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Döngü"
+          }
+        }
+      }
+    },
+    "Loop –" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Döngü –"
+          }
+        }
+      },
+      "comment" : "Watch: the phone's last loop is not known"
+    },
+    "Loop %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Döngü %@"
+          }
+        }
+      },
+      "comment" : "A label that displays the time of the last loop."
+    },
+    "Loop %lld min" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Döngü %lld dk"
+          }
+        }
+      },
+      "comment" : "Watch: minutes since the phone's last loop"
+    },
+    "Loop Age" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Döngü Yaşı"
+          }
+        }
+      },
+      "comment" : "Minutes since the last loop"
     },
     "Loop at %@ failed." : {
       "localizations" : {
@@ -15400,6 +17668,26 @@
       "comment" : "\"Unsuspend If No Temp”",
       "extractionState" : "manual"
     },
+    "Mark Stale After" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bayat Sayma Süresi"
+          }
+        }
+      }
+    },
+    "Mark Stale After applies to every complication: once the reading is older than this, the glucose shows -- with the reading's age, and IOB and COB show -- when the loop has not run within that time.\n\nComplications can fall behind the phone, sometimes by a lot: with the watch app closed, watchOS limits how often they refresh. The Contact Image updates with every reading, so use it if you want every reading on your watch face." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bayat Sayma Süresi her komplikasyon için geçerlidir: ölçüm bu süreden eskiyse glukoz, ölçümün yaşıyla birlikte -- gösterir; döngü bu süre içinde çalışmamışsa IOB ve COB -- gösterir.\n\nKomplikasyonlar telefonun gerisinde kalabilir, bazen de epey: saat uygulaması kapalıyken watchOS yenilenme sıklığını kısıtlar. Kişi Görüntüsü her ölçümde güncellenir; saat kadranınızda her ölçümü görmek istiyorsanız onu kullanın."
+          }
+        }
+      }
+    },
     "Marks when a short-term temporary glucose target is or was active, (potentially) altering when or how much insulin is delivered." : {
       "localizations" : {
         "tr" : {
@@ -15943,6 +18231,38 @@
         }
       }
     },
+    "Meal-Time Reminder" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yemek Zamanı Hatırlatıcısı"
+          }
+        }
+      },
+      "comment" : "A label displayed above the meal-time reminder lead time field."
+    },
+    "Meal-Time Reminder Presets" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yemek Zamanı Hatırlatıcısı Ön Ayarları"
+          }
+        }
+      }
+    },
+    "Meal-time reminder: %lld min" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yemek zamanı hatırlatıcısı: %lld dk"
+          }
+        }
+      },
+      "comment" : "A prefix that is added to a meal note to record the meal-time reminder lead time. The argument is the number of minutes."
+    },
     "Meals" : {
       "localizations" : {
         "tr" : {
@@ -15985,6 +18305,17 @@
         }
       }
     },
+    "Medium" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Orta"
+          }
+        }
+      },
+      "comment" : "Live Activity glucose reading font size"
+    },
     "Medtronic and Dana Users Only" : {
       "localizations" : {
         "tr" : {
@@ -16006,6 +18337,17 @@
       },
       "comment" : "Menu",
       "extractionState" : "manual"
+    },
+    "Meow" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Miyav"
+          }
+        }
+      },
+      "comment" : "Name of a sound file in the alarm sound catalog."
     },
     "Metadata" : {
       "localizations" : {
@@ -16090,6 +18432,17 @@
           }
         }
       }
+    },
+    "Mild" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hafif"
+          }
+        }
+      },
+      "comment" : "Display name for a mild alarm urgency level."
     },
     "milligrams" : {
       "localizations" : {
@@ -16457,6 +18810,17 @@
       },
       "extractionState" : "manual"
     },
+    "Monthly" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aylık"
+          }
+        }
+      },
+      "comment" : "A full-word name for a monthly stat."
+    },
     "Mood Synth" : {
       "localizations" : {
         "tr" : {
@@ -16484,6 +18848,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ hakkında daha fazla bilgi"
+          }
+        }
+      }
+    },
+    "More information about Glucose Reading Font" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glukoz Ölçümü Yazı Tipi hakkında daha fazla bilgi"
           }
         }
       }
@@ -16593,6 +18967,16 @@
         }
       }
     },
+    "New Profile" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeni Profil"
+          }
+        }
+      }
+    },
     "New Release v%@" : {
       "localizations" : {
         "tr" : {
@@ -16632,6 +19016,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sonraki alan"
+          }
+        }
+      }
+    },
+    "Next: %@ starts %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sıradaki: %@, %@ başlar."
           }
         }
       }
@@ -16742,6 +19136,17 @@
         }
       }
     },
+    "No answer from iPhone. Check Trio on your iPhone before trying again." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone'dan yanıt yok. Tekrar denemeden önce iPhone'unuzdaki Trio'yu kontrol edin."
+          }
+        }
+      },
+      "comment" : "Watch message when the phone did not confirm a request"
+    },
     "No biometric identities are enrolled. Please set up Face ID or Touch ID." : {
       "localizations" : {
         "tr" : {
@@ -16791,6 +19196,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kişi Görseli Girişi Yok."
+          }
+        }
+      }
+    },
+    "no data" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "veri yok"
           }
         }
       }
@@ -16959,6 +19374,16 @@
         }
       }
     },
+    "No pump is connected, so the basal rates cannot be sent to the pump." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bağlı pompa yok, bu nedenle bazal hızlar pompaya gönderilemiyor."
+          }
+        }
+      }
+    },
     "No recent determination." : {
       "localizations" : {
         "tr" : {
@@ -17000,6 +19425,27 @@
       },
       "comment" : "Value text for no expiration reminder",
       "extractionState" : "manual"
+    },
+    "No schedule saved." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kayıtlı program yok."
+          }
+        }
+      },
+      "comment" : "A message displayed when a user has not saved a therapy schedule."
+    },
+    "No scheduled switches. Trio keeps the active profile until you switch." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamanlanmış geçiş yok. Siz geçiş yapana kadar Trio etkin profili korur."
+          }
+        }
+      }
     },
     "No Sensor Detected" : {
       "localizations" : {
@@ -17187,6 +19633,16 @@
       "comment" : "UI/UX option",
       "extractionState" : "manual"
     },
+    "Not active" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etkin değil"
+          }
+        }
+      }
+    },
     "Not allowed" : {
       "localizations" : {
         "tr" : {
@@ -17246,6 +19702,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Yeterli glukoz verisi yok. Algoritmayı çalıştırmak için son altı saat içinde en az üç glukoz ölçümü gerekir."
+          }
+        }
+      }
+    },
+    "Not enough room" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeterli yer yok"
           }
         }
       }
@@ -17514,6 +19980,27 @@
           }
         }
       }
+    },
+    "Notes carry the state name the CGM itself uses, such as sensorFailed or warmup. Each state is noted once, and a state that returns after usable readings resume is noted again." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notlar, CGM'in kendi kullandığı durum adını taşır; örneğin sensorFailed veya warmup. Her durum bir kez not edilir; kullanılabilir ölçümler yeniden başladıktan sonra geri dönen bir durum yeniden not edilir."
+          }
+        }
+      }
+    },
+    "Nothing" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiçbir şey"
+          }
+        }
+      },
+      "comment" : "Complication slot shows nothing"
     },
     "Nothing is currently running." : {
       "localizations" : {
@@ -17821,6 +20308,16 @@
         }
       }
     },
+    "One of the screenshots couldn't be read. Try choosing it again or leave it out." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ekran görüntülerinden biri okunamadı. Yeniden seçmeyi deneyin veya onu dışarıda bırakın."
+          }
+        }
+      }
+    },
     "Only adjust these settings if you’re an advanced or returning user who knows what they’re doing." : {
       "localizations" : {
         "tr" : {
@@ -17879,6 +20376,37 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ ögesini aç"
+          }
+        }
+      }
+    },
+    "Open a GitHub Issue" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub'da Sorun Aç"
+          }
+        }
+      }
+    },
+    "Open Can" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kutu Açma"
+          }
+        }
+      },
+      "comment" : "Name of a sound file."
+    },
+    "Open CGM Settings" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CGM Ayarlarını Aç"
           }
         }
       }
@@ -17944,6 +20472,27 @@
           }
         }
       }
+    },
+    "Open Treatments" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tedavileri Aç"
+          }
+        }
+      }
+    },
+    "Open Wrapper" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ambalaj Açma"
+          }
+        }
+      },
+      "comment" : "Name of a sound file."
     },
     "OpenAPS main settings" : {
       "localizations" : {
@@ -18100,6 +20649,16 @@
       },
       "comment" : "Accessibility hint"
     },
+    "Opens the Treatments screen in Trio." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio'da Tedaviler ekranını açar."
+          }
+        }
+      }
+    },
     "Opt out" : {
       "localizations" : {
         "tr" : {
@@ -18162,6 +20721,17 @@
           }
         }
       }
+    },
+    "Other Sounds" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diğer Sesler"
+          }
+        }
+      },
+      "comment" : "A section header for the other sounds available in the tone picker."
     },
     "Other Sources" : {
       "localizations" : {
@@ -18362,6 +20932,16 @@
       },
       "comment" : "Selected Tab"
     },
+    "Overrides and temporary targets are not part of a profile. One that is running stays on and applies on top of the newly active profile." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçersiz kılmalar ve geçici hedefler profilin parçası değildir. Çalışmakta olan bir tanesi açık kalır ve yeni etkin profilin üzerine uygulanır."
+          }
+        }
+      }
+    },
     "Overrides Focus" : {
       "localizations" : {
         "tr" : {
@@ -18466,6 +21046,27 @@
         }
       }
     },
+    "Pairing: keep Trio open at the next reading" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eşleştirme: sonraki ölçümde Trio'yu açık tutun"
+          }
+        }
+      },
+      "comment" : "Text displayed in the status bar when the watch is pairing with a CGM."
+    },
+    "Pairing: keep Trio open, accept the request" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eşleştirme: Trio'yu açık tutun, isteği kabul edin"
+          }
+        }
+      }
+    },
     "Pairinginfo" : {
       "localizations" : {
         "tr" : {
@@ -18565,6 +21166,38 @@
         }
       },
       "extractionState" : "manual"
+    },
+    "Patient Name" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hasta Adı"
+          }
+        }
+      },
+      "comment" : "A label for the patient name input field in the export PDF sheet."
+    },
+    "Pause" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duraklat"
+          }
+        }
+      }
+    },
+    "Paused" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duraklatıldı"
+          }
+        }
+      },
+      "comment" : "A label displayed in the Lock Screen when a meal-time reminder is paused."
     },
     "per" : {
       "localizations" : {
@@ -18923,6 +21556,16 @@
       },
       "extractionState" : "manual"
     },
+    "Position %lld of %lld" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Konum %lld / %lld"
+          }
+        }
+      }
+    },
     "Prediction Type" : {
       "localizations" : {
         "tr" : {
@@ -18985,6 +21628,28 @@
       },
       "comment" : "Adjustment preset not found"
     },
+    "Preset %lld" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ön Ayar %lld"
+          }
+        }
+      },
+      "comment" : "Numbered meal-time reminder preset button"
+    },
+    "Preset name" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ön ayar adı"
+          }
+        }
+      },
+      "comment" : "Placeholder for the text field where the user names a report preset."
+    },
     "Presets" : {
       "localizations" : {
         "tr" : {
@@ -19015,12 +21680,32 @@
         }
       }
     },
+    "Preview" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Önizleme"
+          }
+        }
+      }
+    },
     "Preview Contact Image" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kişi Resmini Önizle"
+          }
+        }
+      }
+    },
+    "Previews use sample data in your units and follow your complication settings. Add them from the watch face editor under Trio. Corner slots curve the label round the face." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Önizlemeler biriminizde örnek veri kullanır ve komplikasyon ayarlarınızı izler. Bunları saat kadranı düzenleyicisinde Trio altından ekleyin. Köşe alanları etiketi kadranın çevresinde kıvırır."
           }
         }
       }
@@ -19098,6 +21783,16 @@
         }
       }
     },
+    "Private. Describe the problem, add screenshots and your logs. Only the Trio team can see it." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gizli. Sorunu açıklayın, ekran görüntüleri ve günlüklerinizi ekleyin. Yalnızca Trio ekibi görebilir."
+          }
+        }
+      }
+    },
     "Proceed" : {
       "localizations" : {
         "tr" : {
@@ -19151,6 +21846,66 @@
       "comment" : "Debug option view Profile",
       "extractionState" : "manual"
     },
+    "Profile %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil %@"
+          }
+        }
+      }
+    },
+    "Profile %@ became active while you were editing, so your changes were not saved. Open this screen again to edit the current values." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siz düzenlerken %@ profili etkin oldu, bu nedenle değişiklikleriniz kaydedilmedi. Güncel değerleri düzenlemek için bu ekranı yeniden açın."
+          }
+        }
+      }
+    },
+    "Profile %@ has changed since it was loaded. Reload and try again." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ profili yüklendiğinden bu yana değişti. Yeniden yükleyip tekrar deneyin."
+          }
+        }
+      }
+    },
+    "Profile %@ was changed while you were editing, so your changes were not saved. Open this screen again to edit the current values." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siz düzenlerken %@ profili değiştirildi, bu nedenle değişiklikleriniz kaydedilmedi. Güncel değerleri düzenlemek için bu ekranı yeniden açın."
+          }
+        }
+      }
+    },
+    "Profile at %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil %@"
+          }
+        }
+      }
+    },
+    "Profile Not Changed" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil Değişmedi"
+          }
+        }
+      }
+    },
     "Profile Override" : {
       "localizations" : {
         "tr" : {
@@ -19163,6 +21918,16 @@
       "comment" : "Service Section",
       "extractionState" : "manual"
     },
+    "Profile Switched" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profile Geçildi"
+          }
+        }
+      }
+    },
     "Profiles" : {
       "localizations" : {
         "tr" : {
@@ -19173,6 +21938,17 @@
         }
       },
       "extractionState" : "manual"
+    },
+    "Programmed on pump" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pompada programlandı"
+          }
+        }
+      },
+      "comment" : "Accessibility label for bolus programmed on the pump itself"
     },
     "Protein" : {
       "localizations" : {
@@ -19222,6 +21998,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Protein: "
+          }
+        }
+      }
+    },
+    "Public. Only for bugs you can describe without personal or health data." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Herkese açık. Yalnızca kişisel veya sağlık verisi olmadan açıklayabileceğiniz hatalar için."
           }
         }
       }
@@ -19356,6 +22142,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Pompa bolus veriyor"
+          }
+        }
+      }
+    },
+    "Pump Logs" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pompa Günlükleri"
           }
         }
       }
@@ -19544,6 +22340,17 @@
         }
       }
     },
+    "Quick buttons for the reminder lead time. Add up to 3 presets, swipe to delete." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hatırlatıcı öncül süresi için hızlı düğmeler. En fazla 3 ön ayar ekleyin, silmek için kaydırın."
+          }
+        }
+      },
+      "comment" : "A description of the meal-time reminder presets."
+    },
     "Quick Pick Treatments" : {
       "localizations" : {
         "tr" : {
@@ -19685,6 +22492,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ham: %lf"
+          }
+        }
+      }
+    },
+    "Read on Apple Watch" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Watch'ta Oku"
           }
         }
       }
@@ -19961,6 +22778,16 @@
         }
       }
     },
+    "Remind Me to Eat" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yemeyi Hatırlat"
+          }
+        }
+      }
+    },
     "Remote Control" : {
       "localizations" : {
         "tr" : {
@@ -19978,6 +22805,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kaldır"
+          }
+        }
+      }
+    },
+    "Remove %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ Kaldır"
           }
         }
       }
@@ -20035,6 +22872,26 @@
       },
       "extractionState" : "stale"
     },
+    "Rename" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeniden Adlandır"
+          }
+        }
+      }
+    },
+    "Rename Profile" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profili Yeniden Adlandır"
+          }
+        }
+      }
+    },
     "Replace CGM Sensor" : {
       "localizations" : {
         "tr" : {
@@ -20057,6 +22914,56 @@
       },
       "comment" : "View/Header when pod expired"
     },
+    "Report %@ and its files will be deleted from the Trio team's server." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ raporu ve dosyaları Trio ekibinin sunucusundan silinecek."
+          }
+        }
+      }
+    },
+    "Report a Problem" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sorun Bildir"
+          }
+        }
+      }
+    },
+    "Report Actions" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapor İşlemleri"
+          }
+        }
+      }
+    },
+    "Report Sent" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapor Gönderildi"
+          }
+        }
+      }
+    },
+    "Reports go only to the Trio team and are deleted after 90 days. You can delete a report yourself at any time." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raporlar yalnızca Trio ekibine gider ve 90 gün sonra silinir. Bir raporu istediğiniz zaman kendiniz silebilirsiniz."
+          }
+        }
+      }
+    },
     "Represents carb equivalent for fat and protein, calculated using the Warsaw Method." : {
       "localizations" : {
         "tr" : {
@@ -20076,6 +22983,27 @@
           }
         }
       }
+    },
+    "Requires Allow Uploading to Nightscout. Supported for Dexcom G6 and G7." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nightscout'a Yüklemeye İzin Ver gerektirir. Dexcom G6 ve G7 için desteklenir."
+          }
+        }
+      }
+    },
+    "Reserved" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ayrılmış"
+          }
+        }
+      },
+      "comment" : "Live Activity widget icon label for the slot taken by a double-width item"
     },
     "Reservoir" : {
       "localizations" : {
@@ -20479,6 +23407,17 @@
         }
       }
     },
+    "Save as Preset…" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ön Ayar Olarak Kaydet…"
+          }
+        }
+      },
+      "comment" : "Button that saves the current report range and chart selection as a named, reusable preset."
+    },
     "Save as Profile" : {
       "localizations" : {
         "tr" : {
@@ -20501,6 +23440,16 @@
       },
       "extractionState" : "manual"
     },
+    "Save Current Settings as New Profile" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçerli Ayarları Yeni Profil Olarak Kaydet"
+          }
+        }
+      }
+    },
     "Save on Pump" : {
       "localizations" : {
         "tr" : {
@@ -20522,6 +23471,27 @@
         }
       }
     },
+    "Save Report Preset" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapor Ön Ayarını Kaydet"
+          }
+        }
+      },
+      "comment" : "Title of the alert prompting for a name when saving a report preset."
+    },
+    "Save the file or send it to someone helping you on Discord or Facebook. Contains glucose, insulin and carbs; passwords and serial numbers are removed." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dosyayı kaydedin veya Discord ya da Facebook'ta size yardım eden birine gönderin. Glukoz, insülin ve karbonhidrat içerir; parolalar ve seri numaraları kaldırılır."
+          }
+        }
+      }
+    },
     "Saved Food" : {
       "localizations" : {
         "tr" : {
@@ -20533,6 +23503,17 @@
       },
       "comment" : "Saved Food Presets"
     },
+    "Saved Reports" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kayıtlı Raporlar"
+          }
+        }
+      },
+      "comment" : "Section header listing the user's saved report presets."
+    },
     "Saved to %@" : {
       "localizations" : {
         "tr" : {
@@ -20543,6 +23524,17 @@
         }
       },
       "extractionState" : "manual"
+    },
+    "Saves the current range and chart selection for reuse." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geçerli aralığı ve grafik seçimini yeniden kullanmak için kaydeder."
+          }
+        }
+      },
+      "comment" : "Explanatory message shown in the Save Report Preset alert."
     },
     "Saving Carbs..." : {
       "localizations" : {
@@ -20565,6 +23557,17 @@
         }
       },
       "comment" : "button title for saving low reservoir reminder while saving"
+    },
+    "Saw Wave" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Testere Dalgası"
+          }
+        }
+      },
+      "comment" : "Name of a sound file."
     },
     "Scales down your basal rate to 50% at this value." : {
       "localizations" : {
@@ -20629,6 +23632,46 @@
       },
       "extractionState" : "manual"
     },
+    "Scheduled Switch" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamanlanmış Geçiş"
+          }
+        }
+      }
+    },
+    "Scheduled Switch Not Done" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamanlanmış Geçiş Yapılmadı"
+          }
+        }
+      }
+    },
+    "Scheduled Switches" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamanlanmış Geçişler"
+          }
+        }
+      }
+    },
+    "Scheduled Switches Not Changed" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamanlanmış Geçişler Değiştirilmedi"
+          }
+        }
+      }
+    },
     "Scheduled Temp Targets" : {
       "localizations" : {
         "tr" : {
@@ -20650,6 +23693,37 @@
       },
       "extractionState" : "manual"
     },
+    "Score calculation" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Puan hesaplaması"
+          }
+        }
+      },
+      "comment" : "Expandable breakdown of the GRI score for the selected period."
+    },
+    "Screenshot %lld" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ekran görüntüsü %lld"
+          }
+        }
+      }
+    },
+    "Screenshots" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ekran Görüntüleri"
+          }
+        }
+      }
+    },
     "SD" : {
       "localizations" : {
         "tr" : {
@@ -20667,6 +23741,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Arama Sonuçları"
+          }
+        }
+      }
+    },
+    "Second line on Trio Glucose, Trio Gauge and Trio Chart." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio Glukoz, Trio Gösterge ve Trio Grafik üzerindeki ikinci satır."
           }
         }
       }
@@ -20720,6 +23804,17 @@
           }
         }
       }
+    },
+    "Select a Voice" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bir Ses Seçin"
+          }
+        }
+      },
+      "comment" : "A label for a picker that lets the user choose a voice."
     },
     "Select Adjustment" : {
       "localizations" : {
@@ -20853,6 +23948,36 @@
         }
       }
     },
+    "Send to the Trio Team" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio Ekibine Gönder"
+          }
+        }
+      }
+    },
+    "Sending" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gönderiliyor"
+          }
+        }
+      }
+    },
+    "Sending Report" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapor Gönderiliyor"
+          }
+        }
+      }
+    },
     "Sens Ratio" : {
       "localizations" : {
         "tr" : {
@@ -20960,6 +24085,17 @@
       },
       "extractionState" : "manual"
     },
+    "Sensor code needed" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sensör kodu gerekli"
+          }
+        }
+      },
+      "comment" : "Text displayed in a watch when the CGM's sensor needs a code to be paired."
+    },
     "Sensor Ending Soon" : {
       "localizations" : {
         "tr" : {
@@ -20983,6 +24119,17 @@
       },
       "extractionState" : "manual"
     },
+    "Sensor expired" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sensörün süresi doldu"
+          }
+        }
+      },
+      "comment" : "Text displayed in a notification when a sensor has expired."
+    },
     "Sensor expires soon" : {
       "localizations" : {
         "tr" : {
@@ -20993,6 +24140,17 @@
         }
       },
       "extractionState" : "manual"
+    },
+    "Sensor failed" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sensör arızalandı"
+          }
+        }
+      },
+      "comment" : "Text displayed in a notification when a CGM sensor has failed."
     },
     "Sensor Footer checksum" : {
       "localizations" : {
@@ -21015,6 +24173,17 @@
         }
       },
       "extractionState" : "manual"
+    },
+    "Sensor issue" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sensör sorunu"
+          }
+        }
+      },
+      "comment" : "Text displayed in a notification when a sensor has a temporary issue."
     },
     "Sensor Lifecycle Scenario" : {
       "localizations" : {
@@ -21082,6 +24251,27 @@
       },
       "extractionState" : "manual"
     },
+    "Sensor warmup" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sensör ısınıyor"
+          }
+        }
+      },
+      "comment" : "Text displayed in a notification when a CGM sensor is warming up."
+    },
+    "Sent Reports" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gönderilen Raporlar"
+          }
+        }
+      }
+    },
     "Series" : {
       "localizations" : {
         "tr" : {
@@ -21124,6 +24314,16 @@
         }
       }
     },
+    "Set a lead time between bolusing and eating, with an alarm when it is time to eat." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bolus ile yemek arasına bir bekleme süresi koyun; yemek zamanı geldiğinde alarm çalar."
+          }
+        }
+      }
+    },
     "Set boundaries for insulin delivery and carb entries to help Trio keep you safe." : {
       "localizations" : {
         "tr" : {
@@ -21140,6 +24340,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gösterilecek Değerleri Ayarla"
+          }
+        }
+      }
+    },
+    "Set how many minutes before eating you want to bolus. The reminder starts off for each meal. Once the bolus is confirmed, an alarm counts down until it is time to eat." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yemekten kaç dakika önce bolus yapmak istediğinizi belirleyin. Hatırlatıcı her öğün için kapalı başlar. Bolus onaylandıktan sonra bir alarm yemek zamanına kadar geri sayar."
           }
         }
       }
@@ -21194,6 +24404,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ana glukoz grafiğindeki, Live Activity'lerdeki ve bolus hesaplayıcıdaki glukoz ölçümleri için renk şemasını belirleyin. Her seçeneğin açıklaması aşağıdadır."
+          }
+        }
+      }
+    },
+    "Set the size of the glucose reading." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glukoz ölçümünün boyutunu ayarlayın."
           }
         }
       }
@@ -21263,6 +24483,16 @@
       },
       "extractionState" : "manual"
     },
+    "Setup & Configuration" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kurulum ve Yapılandırma"
+          }
+        }
+      }
+    },
     "Setup Complete" : {
       "localizations" : {
         "tr" : {
@@ -21304,6 +24534,16 @@
         }
       }
     },
+    "Share CGM Logs" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CGM Günlüklerini Paylaş"
+          }
+        }
+      }
+    },
     "Share logs" : {
       "localizations" : {
         "tr" : {
@@ -21332,6 +24572,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Yalnızca çökme raporlarını paylaş — kullanım verisi paylaşma."
+          }
+        }
+      }
+    },
+    "Share Pump Logs" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pompa Günlüklerini Paylaş"
+          }
+        }
+      }
+    },
+    "Share Trio Logs" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio Günlüklerini Paylaş"
           }
         }
       }
@@ -21372,6 +24632,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kısayollar Entegrasyonu"
+          }
+        }
+      }
+    },
+    "Show -- once data is older than this. Complications can lag." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veriler bundan daha eskiyse -- göster. Komplikasyonlar gecikebilir."
           }
         }
       }
@@ -21543,6 +24813,16 @@
         }
       }
     },
+    "Shown in the report header. Leave blank to omit." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapor başlığında gösterilir. İstemiyorsanız boş bırakın."
+          }
+        }
+      }
+    },
     "Shows an insulin dose, which can be a small automated dose (super-micro-bolus), a manually entered dose, or one given externally (e.g., a pen shot)." : {
       "localizations" : {
         "tr" : {
@@ -21573,6 +24853,28 @@
         }
       },
       "comment" : "Text displayed in a hint when the user enables the feature to show the forecast on the Apple Watch."
+    },
+    "Shows Glycemia Risk Index details" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glisemi Risk İndeksi ayrıntılarını gösterir"
+          }
+        }
+      },
+      "comment" : "An accessibility hint for the \"GRI\" button that triggers the sheet."
+    },
+    "Shows if Trio is looping. Green: looped in the last 5 minutes. Yellow: up to 10 minutes ago. Red: longer ago. Below is the time of the last loop." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio'nun döngü çalıştırıp çalıştırmadığını gösterir. Yeşil: son 5 dakika içinde döngü çalıştı. Sarı: en fazla 10 dakika önce. Kırmızı: daha eski. Altta son döngünün zamanı yer alır."
+          }
+        }
+      },
+      "comment" : "Description of the loop status watch complication"
     },
     "Shows the COB value calculated by the algorithm at a specific time in the past. These values are snapshots and won’t change if carbs are added or removed after the fact." : {
       "localizations" : {
@@ -21685,6 +24987,27 @@
         }
       }
     },
+    "Sine Wave" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sinüs Dalgası"
+          }
+        }
+      },
+      "comment" : "Name of a sound file in the catalog."
+    },
+    "Sizes follow your iPhone's text size setting, so the reading keeps scaling if you change the text size in iOS Settings." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boyutlar iPhone'unuzun metin boyutu ayarını izler; iOS Ayarlarında metin boyutunu değiştirirseniz ölçüm de buna göre ölçeklenir."
+          }
+        }
+      }
+    },
     "Skip Bolus screen after carbs" : {
       "localizations" : {
         "tr" : {
@@ -21783,6 +25106,37 @@
         }
       },
       "comment" : "v"
+    },
+    "Small" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Küçük"
+          }
+        }
+      },
+      "comment" : "Live Activity glucose reading font size"
+    },
+    "Small Line" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Küçük Satır"
+          }
+        }
+      }
+    },
+    "Small Line is the text under the glucose on Trio Glucose circular slots, beside the ring on Trio Gauge rectangular slots, and the second line of Trio Chart. Trio IOB has a fixed layout." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Küçük Satır, Trio Glukoz dairesel alanlarında glukozun altındaki, Trio Gösterge dikdörtgen alanlarında halkanın yanındaki metin ve Trio Grafik'in ikinci satırıdır. Trio IOB'nin düzeni sabittir."
+          }
+        }
+      }
     },
     "Smaller iPhone Screens" : {
       "localizations" : {
@@ -22101,6 +25455,17 @@
         }
       }
     },
+    "snoozed, %@ remaining" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ertelendi, %@ kaldı"
+          }
+        }
+      },
+      "comment" : "Accessibility: alarm snooze; %@ is a duration like \"15 minutes\". Word it so %@ stays unchanged."
+    },
     "snoozed, %d minutes remaining" : {
       "localizations" : {
         "tr" : {
@@ -22111,6 +25476,27 @@
         }
       },
       "comment" : "Accessibility: alarm snooze"
+    },
+    "Software in use" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kullanılan yazılım"
+          }
+        }
+      },
+      "comment" : "PDF export header section label for the Trio software version and build date in use."
+    },
+    "Some files didn't reach the Trio team's server. Please try again." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bazı dosyalar Trio ekibinin sunucusuna ulaşmadı. Lütfen tekrar deneyin."
+          }
+        }
+      }
     },
     "Some helpful reminders:" : {
       "localizations" : {
@@ -22138,6 +25524,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Başka bir metin"
+          }
+        }
+      }
+    },
+    "Some Profiles Were Not Imported" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bazı Profiller İçe Aktarılmadı"
           }
         }
       }
@@ -22225,6 +25621,39 @@
       },
       "comment" : "Information displayed when watch app data outdated or stale."
     },
+    "Standard (%@)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standart (%@)"
+          }
+        }
+      },
+      "comment" : "Standard lower threshold for TIR and TITR statistics"
+    },
+    "Standard Lower Threshold" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standart Alt Eşik"
+          }
+        }
+      },
+      "comment" : "Search term for the standard lower range threshold setting."
+    },
+    "Standard:" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Standart:"
+          }
+        }
+      },
+      "comment" : "Heading for the standard lower range threshold description."
+    },
     "start" : {
       "localizations" : {
         "tr" : {
@@ -22251,6 +25680,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Başlangıç Tarihi"
+          }
+        }
+      }
+    },
+    "Start Meal-Time Reminder" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yemek Zamanı Hatırlatıcısını Başlat"
           }
         }
       }
@@ -22438,6 +25877,26 @@
       "comment" : "Service Section",
       "extractionState" : "manual"
     },
+    "Status" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Durum"
+          }
+        }
+      }
+    },
+    "Stay Anonymous" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anonim Kal"
+          }
+        }
+      }
+    },
     "Stay in open loop (no automated dosing) for a bit to help Trio catch up to keep you safe" : {
       "localizations" : {
         "tr" : {
@@ -22529,6 +25988,17 @@
           }
         }
       }
+    },
+    "Stop meal-time reminder" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yemek zamanı hatırlatıcısını durdur"
+          }
+        }
+      },
+      "comment" : "A button that stops the meal-time reminder."
     },
     "Stop override" : {
       "localizations" : {
@@ -22651,6 +26121,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Stil"
+          }
+        }
+      }
+    },
+    "Submit" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gönder"
           }
         }
       }
@@ -23330,6 +26810,36 @@
         }
       }
     },
+    "Thank you. Your report ID is %@. Mention it if you ask about this on Discord or Facebook." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Teşekkürler. Rapor kimliğiniz: %@. Discord veya Facebook'ta bu konuyu sorarken bunu belirtin."
+          }
+        }
+      }
+    },
+    "The active Nightscout profile %@ can not be imported: %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etkin Nightscout profili %@ içe aktarılamıyor: %@"
+          }
+        }
+      }
+    },
+    "The active profile cannot be deleted." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Etkin profil silinemez."
+          }
+        }
+      }
+    },
     "The Adjustment Factor (AF) allows you to control how quickly and effectively Dynamic ISF responds to changes in glucose levels." : {
       "localizations" : {
         "tr" : {
@@ -23468,6 +26978,36 @@
       "comment" : "\"Max COB\"",
       "extractionState" : "manual"
     },
+    "The Default profile cannot be deleted." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Varsayılan profil silinemez."
+          }
+        }
+      }
+    },
+    "The Default profile cannot be renamed." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Varsayılan profil yeniden adlandırılamaz."
+          }
+        }
+      }
+    },
+    "The Default profile takes the values of the active profile %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Varsayılan profil, etkin %@ profilinin değerlerini alır."
+          }
+        }
+      }
+    },
     "The default setting is based on this calculation:" : {
       "localizations" : {
         "tr" : {
@@ -23557,6 +27097,17 @@
           }
         }
       }
+    },
+    "The final GRI score is capped at 100. Calculations use unrounded values." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nihai GRI puanı en fazla 100 olur. Hesaplamalarda yuvarlanmamış değerler kullanılır."
+          }
+        }
+      },
+      "comment" : "Explains the cap and why displayed rounded values may not add up exactly."
     },
     "The first value is your profile Carb Ratio (CR). The second value, after the arrow, is your adjusted CR used for the most recent automated dosing calculation." : {
       "localizations" : {
@@ -23678,6 +27229,66 @@
         }
       }
     },
+    "The name %@ is reserved." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ adı ayrılmıştır."
+          }
+        }
+      }
+    },
+    "The name must be at most %lld characters." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ad en fazla %lld karakter olmalıdır."
+          }
+        }
+      }
+    },
+    "The name must not be empty." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ad boş olmamalıdır."
+          }
+        }
+      }
+    },
+    "The name must not contain a period." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ad nokta içermemelidir."
+          }
+        }
+      }
+    },
+    "The name must not start or end with spaces." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ad boşlukla başlamamalı veya bitmemelidir."
+          }
+        }
+      }
+    },
+    "The name must not start with $." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ad $ ile başlamamalıdır."
+          }
+        }
+      }
+    },
     "The Night window runs from 'Night Starts' back around to 'Day Starts' — so by default, Night covers %1$@ through %2$@ the next morning." : {
       "localizations" : {
         "tr" : {
@@ -23750,6 +27361,46 @@
         }
       }
     },
+    "The profile could not be read." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil okunamadı."
+          }
+        }
+      }
+    },
+    "The profiles could not be saved, and the pump may still hold the basal rates of profile %@ while Trio uses those of profile %@. Check the basal schedule on the pump." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profiller kaydedilemedi. Pompada hâlâ %@ profilinin bazal hızları bulunuyor olabilir, Trio ise %@ profilinin hızlarını kullanıyor. Pompadaki bazal programını kontrol edin."
+          }
+        }
+      }
+    },
+    "The profiles could not be saved." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profiller kaydedilemedi."
+          }
+        }
+      }
+    },
+    "The pump did not accept the basal rates: %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pompa bazal hızlarını kabul etmedi: %@"
+          }
+        }
+      }
+    },
     "The ratio of how sensitive or resistant to insulin you are in the current loop cycle. Baseline = 1.0, Sensitive < 1.0, Resistant > 1.0" : {
       "localizations" : {
         "tr" : {
@@ -23766,6 +27417,57 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kalan Karbonhidrat Üst Sınırı, glukoz ölçümlerinizde net bir emilim belirtisi olmasa bile sistemin 4 saat boyunca emildiğini varsayacağı karbonhidrat miktarının üst sınırını tanımlar."
+          }
+        }
+      }
+    },
+    "The report has no pages to export." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raporda dışa aktarılacak sayfa yok."
+          }
+        }
+      },
+      "comment" : "Error message when attempting to export a report with no pages."
+    },
+    "The report is too large. Try fewer or smaller screenshots." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapor çok büyük. Daha az veya daha küçük ekran görüntüsü deneyin."
+          }
+        }
+      }
+    },
+    "The report won't include your name or contact details." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapor adınızı veya iletişim bilgilerinizi içermez."
+          }
+        }
+      }
+    },
+    "The scheduled switch to %@ did not happen: %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ profiline zamanlanmış geçiş gerçekleşmedi: %@"
+          }
+        }
+      }
+    },
+    "The scheduled switches have changed since they were loaded. Reload and try again." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamanlanmış geçişler yüklendikten sonra değişti. Yeniden yükleyip tekrar deneyin."
           }
         }
       }
@@ -23820,6 +27522,36 @@
         }
       }
     },
+    "The time of a scheduled switch must be a whole minute of the day." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamanlanmış geçişin saati günün tam bir dakikası olmalıdır."
+          }
+        }
+      }
+    },
+    "The Trio team's server couldn't take the report right now (error %lld)." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio ekibinin sunucusu raporu şu anda alamadı (hata %lld)."
+          }
+        }
+      }
+    },
+    "The Trio team's server sent an answer the app doesn't understand." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio ekibinin sunucusu uygulamanın anlamadığı bir yanıt gönderdi."
+          }
+        }
+      }
+    },
     "The Upload Treatments toggle enables uploading of the following data sets to your connected Nightscout URL:" : {
       "localizations" : {
         "tr" : {
@@ -23840,6 +27572,26 @@
         }
       }
     },
+    "The watch’s urgent low alarm sounds through Silent Mode" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saatin acil düşük alarmı Sessiz Mod'da da çalar"
+          }
+        }
+      }
+    },
+    "The weekday of a scheduled switch must be 1 to 7." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zamanlanmış geçişin haftanın günü 1 ile 7 arasında olmalıdır."
+          }
+        }
+      }
+    },
     "Therapy" : {
       "localizations" : {
         "tr" : {
@@ -23851,12 +27603,32 @@
       },
       "comment" : "Therapy menu item in the Settings main view."
     },
+    "Therapy Profiles" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tedavi Profilleri"
+          }
+        }
+      }
+    },
     "Therapy Settings" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Tedavi Ayarları"
+          }
+        }
+      }
+    },
+    "Therapy settings show the current schedules. The range doesn't apply to them." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tedavi ayarları güncel programları gösterir. Aralık bunlar için geçerli değildir."
           }
         }
       }
@@ -23871,12 +27643,42 @@
         }
       }
     },
+    "There can be at most %lld profiles. Delete a profile before creating another." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En fazla %lld profil olabilir. Yeni bir profil oluşturmadan önce bir profili silin."
+          }
+        }
+      }
+    },
+    "There can be at most %lld scheduled switches." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En fazla %lld zamanlanmış geçiş olabilir."
+          }
+        }
+      }
+    },
     "There has been no empirical data analysis to support the use of the Sigmoid Formula for dynamic sensitivity determination." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Dinamik duyarlılık belirlemesinde Sigmoid Formülünün kullanımını destekleyen deneysel bir veri analizi bulunmamaktadır."
+          }
+        }
+      }
+    },
+    "There is no profile named %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ adında bir profil yok."
           }
         }
       }
@@ -23993,6 +27795,16 @@
         }
       },
       "extractionState" : "manual"
+    },
+    "This build of Trio can't send reports. Please share your logs on Discord or Facebook instead." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio'nun bu derlemesi rapor gönderemez. Lütfen bunun yerine günlüklerinizi Discord veya Facebook'ta paylaşın."
+          }
+        }
+      }
     },
     "This cap prevents the system from overestimating how much insulin is needed when carb absorption isn't visible, offering a safeguard for accurate dosing." : {
       "localizations" : {
@@ -24665,6 +28477,16 @@
         }
       }
     },
+    "Tidepool Login Required" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidepool Girişi Gerekli"
+          }
+        }
+      }
+    },
     "Time" : {
       "localizations" : {
         "tr" : {
@@ -24784,6 +28606,68 @@
       "comment" : "\"Insulin Peak Time\"",
       "extractionState" : "manual"
     },
+    "Time to eat" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yemek zamanı"
+          }
+        }
+      }
+    },
+    "Time to eat in" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yemek zamanına kalan"
+          }
+        }
+      },
+      "comment" : "Title of a countdown timer displayed in an alarm."
+    },
+    "Time to eat!" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yemek zamanı!"
+          }
+        }
+      }
+    },
+    "Time to eat! You bolused %@ U for %@ g of carbs." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yemek zamanı! %@ U bolus yaptınız (%@ g karbonhidrat için)."
+          }
+        }
+      },
+      "comment" : "Text displayed in a local notification when the meal-time reminder fires. The first argument is the bolused insulin amount. The second argument is the amount of carbs to consume."
+    },
+    "Time to eat! You bolused %@ U." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yemek zamanı! %@ U bolus yaptınız."
+          }
+        }
+      }
+    },
+    "Time to eat! You logged %@ g of carbs." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yemek zamanı! %@ g karbonhidrat kaydettiniz."
+          }
+        }
+      }
+    },
     "time unknown" : {
       "localizations" : {
         "tr" : {
@@ -24795,6 +28679,17 @@
       },
       "comment" : "Accessibility: elapsed time unavailable",
       "extractionState" : "stale"
+    },
+    "Time until you can eat" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yemek yiyebilmenize kalan süre"
+          }
+        }
+      },
+      "comment" : "A label describing the countdown timer."
     },
     "Time-Sensitive" : {
       "localizations" : {
@@ -24885,6 +28780,49 @@
           }
         }
       }
+    },
+    "TIR (%@-%@)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TIR (%@-%@)"
+          }
+        }
+      },
+      "comment" : "Time in Range with the selected lower threshold and the upper threshold."
+    },
+    "TIR Lower Threshold" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TIR Alt Eşiği"
+          }
+        }
+      },
+      "comment" : "Setting for the lower glucose boundary shared by TIR and TITR statistics."
+    },
+    "Title (optional)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Başlık (isteğe bağlı)"
+          }
+        }
+      }
+    },
+    "TITR (%@-%@)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TITR (%@-%@)"
+          }
+        }
+      },
+      "comment" : "Time in Tight Range with either the Standard or Extended lower threshold."
     },
     "To" : {
       "localizations" : {
@@ -25339,12 +29277,44 @@
         }
       }
     },
+    "Trio — Statistics Report" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio — İstatistik Raporu"
+          }
+        }
+      },
+      "comment" : "The title of the PDF export."
+    },
+    "Trio %@ · Build %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio %@ · Derleme %@"
+          }
+        }
+      },
+      "comment" : "PDF export header line listing the Trio app version and build date. Arguments: Trio version, build date."
+    },
     "Trio adjusts your insulin automatically." : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Trio insülininizi otomatik olarak ayarlar."
+          }
+        }
+      }
+    },
+    "Trio always uses the active profile." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio her zaman etkin profili kullanır."
           }
         }
       }
@@ -25388,6 +29358,17 @@
           }
         }
       }
+    },
+    "Trio Chart" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio Grafik"
+          }
+        }
+      },
+      "comment" : "Name of the glucose chart watch complication"
     },
     "Trio checks your glucose every five minutes and changes your insulin for you. You need a working CGM and a connected pump." : {
       "localizations" : {
@@ -25450,6 +29431,26 @@
         }
       }
     },
+    "Trio could not switch within 24 hours of the scheduled time." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio, zamanlanan saatten sonraki 24 saat içinde geçiş yapamadı."
+          }
+        }
+      }
+    },
+    "Trio couldn't confirm with Apple that this copy of the app is genuine. Please try again later." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio, uygulamanın bu kopyasının orijinal olduğunu Apple ile doğrulayamadı. Lütfen daha sonra tekrar deneyin."
+          }
+        }
+      }
+    },
     "Trio Docs" : {
       "localizations" : {
         "tr" : {
@@ -25490,6 +29491,48 @@
         }
       }
     },
+    "Trio Gauge" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio Gösterge"
+          }
+        }
+      },
+      "comment" : "Name of the glucose ring watch complication"
+    },
+    "Trio Glucose" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio Glukoz"
+          }
+        }
+      },
+      "comment" : "Name of the glucose watch complication"
+    },
+    "Trio has not been able to switch to %@ as scheduled at %@: %@ Open Trio." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio, %@ profiline %@ için zamanlanan geçişi yapamadı: %@ Trio'yu açın."
+          }
+        }
+      }
+    },
+    "Trio has not been able to switch to %@ as scheduled at %@. Open Trio." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio, %@ profiline %@ için zamanlanan geçişi yapamadı. Trio'yu açın."
+          }
+        }
+      }
+    },
     "Trio has not looped in %lld minutes." : {
       "localizations" : {
         "tr" : {
@@ -25520,6 +29563,16 @@
         }
       }
     },
+    "Trio imported the other profiles. You can create the missing ones later in Settings > Therapy > Therapy Profiles." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio diğer profilleri içe aktardı. Eksik olanları daha sonra Ayarlar > Tedavi > Tedavi Profilleri bölümünde oluşturabilirsiniz."
+          }
+        }
+      }
+    },
     "Trio includes several algorithm settings that allow you to customize the oref algorithm behavior to suit your specific needs." : {
       "localizations" : {
         "tr" : {
@@ -25539,6 +29592,17 @@
           }
         }
       }
+    },
+    "Trio IOB" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio IOB"
+          }
+        }
+      },
+      "comment" : "Name of the insulin on board watch complication"
     },
     "Trio is a powerful app that helps you manage your diabetes. Let's get started by setting up a few important parameters that will help Trio work effectively for you." : {
       "localizations" : {
@@ -25590,6 +29654,16 @@
         }
       }
     },
+    "Trio keeps at most %lld profiles." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio en fazla %lld profil saklar."
+          }
+        }
+      }
+    },
     "Trio leaves your basal alone unless your glucose goes low." : {
       "localizations" : {
         "tr" : {
@@ -25619,6 +29693,17 @@
           }
         }
       }
+    },
+    "Trio Loop" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio Döngü"
+          }
+        }
+      },
+      "comment" : "Name of the loop status watch complication"
     },
     "Trio may lower or stop your basal insulin when it forecasts you are heading low. It will never give extra insulin to bring a high down.\nTrio does not wait for one set glucose number. It watches your forecast and lowers basal early. While this mode is on, Trio acts as if your Max IOB is 0. Your saved setting does not change." : {
       "localizations" : {
@@ -25733,6 +29818,16 @@
         }
       }
     },
+    "Trio sends this profile's basal rates to the pump and starts using its carb ratios, insulin sensitivities and glucose targets right away." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio bu profilin bazal hızlarını pompaya gönderir ve karbonhidrat oranlarını, insülin duyarlılıklarını ve glukoz hedeflerini hemen kullanmaya başlar."
+          }
+        }
+      }
+    },
     "Trio State Result" : {
       "localizations" : {
         "tr" : {
@@ -25773,12 +29868,52 @@
         }
       }
     },
+    "Trio switched to %@ as scheduled (%@)." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio zamanlandığı gibi %@ profiline geçti (%@)."
+          }
+        }
+      }
+    },
+    "Trio switched to %@, scheduled for %@, done at %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio %@ profiline geçti. %@ için zamanlanmıştı, %@ saatinde yapıldı."
+          }
+        }
+      }
+    },
+    "Trio switches the active profile at the scheduled starts. A profile stays active until the next scheduled start, also after a switch you make yourself. A paused start does not run until you resume it." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio etkin profili zamanlanmış başlangıçlarda değiştirir. Bir profil, siz kendiniz geçiş yaptıktan sonra da, bir sonraki zamanlanmış başlangıca kadar etkin kalır. Duraklatılmış bir başlangıç, siz sürdürmeden çalışmaz."
+          }
+        }
+      }
+    },
     "Trio Up-Time" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Trio Çalışma Süresi"
+          }
+        }
+      }
+    },
+    "Trio uses the new settings, but could not store them with the active profile. Save again to retry." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio yeni ayarları kullanıyor ancak bunları etkin profille birlikte saklayamadı. Yeniden denemek için tekrar kaydedin."
           }
         }
       }
@@ -25903,6 +30038,16 @@
         }
       }
     },
+    "Try Again" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tekrar Dene"
+          }
+        }
+      }
+    },
     "Try again in a moment, or configure your Therapy Settings manually instead." : {
       "localizations" : {
         "tr" : {
@@ -25950,6 +30095,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bunu açmak, bir Geçersiz Kılma veya Geçici Hedef ön ayarını etkinleştirdiğinizde bir onay penceresi gösterir. Bu, yanlışlıkla bir ön ayarı etkinleştirmekten kaçınmak isteyen kullanıcılar içindir."
+          }
+        }
+      }
+    },
+    "Turning this on will show the grams of carbs needed to prevent a low as a notification badge on the Trio home screen located above the main icon.\n\nOnce enabled, set the Carbs Required Threshold to the lowest number of carbs you'd like to be recommended. A recommendation will not be given if carbs required is below this number.\n\nNote: The carbs suggested with this feature are to be used as a recommendation, not as a requirement. Depending on the current accuracy of your sensor and the accuracy of your settings, the suggested carbs can vary widely. Use your best judgement before ingesting the suggested quantity of carbs." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu seçenek açıldığında, düşük glukozu önlemek için gereken karbonhidrat gramı, Trio ana ekranında ana simgenin üstünde bir bildirim rozeti olarak gösterilir.\n\nEtkinleştirdikten sonra Gerekli Karbonhidrat Eşiği'ni, önerilmesini istediğiniz en düşük karbonhidrat miktarına ayarlayın. Gerekli karbonhidrat bu sayının altındaysa öneri verilmez.\n\nNot: Bu özellikle önerilen karbonhidratlar bir zorunluluk değil, bir öneri olarak kullanılmalıdır. Sensörünüzün güncel doğruluğuna ve ayarlarınızın doğruluğuna bağlı olarak önerilen karbonhidrat miktarı büyük ölçüde değişebilir. Önerilen miktarda karbonhidrat almadan önce kendi değerlendirmenizi yapın."
+          }
+        }
+      }
+    },
+    "Two scheduled switches start on %@ at %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "İki zamanlanmış geçiş %@ günü %@ saatinde başlıyor."
           }
         }
       }
@@ -26217,6 +30382,16 @@
         }
       }
     },
+    "Unknown glucose units %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilinmeyen glukoz birimi %@."
+          }
+        }
+      }
+    },
     "Unsuspend If No Temp" : {
       "localizations" : {
         "tr" : {
@@ -26228,12 +30403,32 @@
       },
       "comment" : "Unsuspend If No Temp"
     },
+    "until %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "bitiş: %@"
+          }
+        }
+      }
+    },
     "Until %@" : {
       "localizations" : {
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@ tarihine kadar"
+          }
+        }
+      }
+    },
+    "Up to %lld screenshots or photos." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En fazla %lld ekran görüntüsü veya fotoğraf."
           }
         }
       }
@@ -26403,6 +30598,16 @@
       },
       "comment" : "Nightscout option"
     },
+    "Upload CGM Sensor States" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CGM Sensör Durumlarını Yükle"
+          }
+        }
+      }
+    },
     "Upload Glucose" : {
       "localizations" : {
         "tr" : {
@@ -26425,6 +30630,16 @@
       "comment" : "CGM option",
       "extractionState" : "manual"
     },
+    "Uploads to Tidepool are paused. Tap to log in." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidepool'a yüklemeler duraklatıldı. Giriş yapmak için dokunun."
+          }
+        }
+      }
+    },
     "Upper limit of the Autosens Ratio." : {
       "localizations" : {
         "tr" : {
@@ -26444,6 +30659,17 @@
           }
         }
       }
+    },
+    "Urgency Level" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aciliyet Düzeyi"
+          }
+        }
+      },
+      "comment" : "A label for the urgency level slider."
     },
     "Urgent Low" : {
       "localizations" : {
@@ -26605,6 +30831,16 @@
       "comment" : "Headline Use Sigmoid Function",
       "extractionState" : "manual"
     },
+    "Use this if the Trio complications lag. It shows every new reading on your watch face." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio komplikasyonları gecikiyorsa bunu kullanın. Her yeni ölçümü saat kadranınızda gösterir."
+          }
+        }
+      }
+    },
     "Use this to check whether your basal rates hold you steady. Trio makes no changes unless your glucose goes low. Then it stops your basal until you come back up.\nTrio also stops adjusting for sensitivity, so you see your own settings at work. Turning this on cancels any temp basal Trio set. Use it for short, planned times." : {
       "localizations" : {
         "tr" : {
@@ -26614,6 +30850,17 @@
           }
         }
       }
+    },
+    "Use this when the Trio complications fall behind. Your watch only lets complications update a few times an hour, so they can show old numbers. The Contact Image does not have this limit: it changes with every new reading.\n\nTrio draws your data into the photo of a contact on your iPhone. You pick what it shows, like glucose, trend, IOB, COB or the last loop. Add that contact to a watch face with the Contacts complication." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio komplikasyonları geride kaldığında bunu kullanın. Saatiniz komplikasyonların saatte yalnızca birkaç kez güncellenmesine izin verir, bu yüzden eski değerler gösterebilirler. Kişi Görüntüsü'nde bu sınır yoktur: her yeni ölçümle değişir.\n\nTrio verilerinizi iPhone'unuzdaki bir kişinin fotoğrafına çizer. Glukoz, eğilim, IOB, COB veya son döngü gibi neyin gösterileceğini siz seçersiniz. Bu kişiyi Kişiler komplikasyonuyla bir saat kadranına ekleyin."
+          }
+        }
+      },
+      "comment" : "A hint for the Contact Image setting."
     },
     "Use your Tidepool credentials to log in. If you don't have a Tidepool account, you can sign up on the login page.\n\nWhen connected, Trio uploads your glucose, carb entries, insulin (bolus and basal), pump settings, and therapy settings to Tidepool.\n\nTherapy settings include basal schedules, carb ratios, insulin sensitivities, and glucose targets." : {
       "localizations" : {
@@ -26645,6 +30892,17 @@
         }
       }
     },
+    "Uses the established lower threshold of %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yerleşik alt eşik olan %@ değerini kullanır."
+          }
+        }
+      },
+      "comment" : "Standard lower range threshold description"
+    },
     "Uses the fairly established Time in Tight Range definition, which is defined as time between %@ and %@  %@." : {
       "localizations" : {
         "tr" : {
@@ -26666,6 +30924,17 @@
           }
         }
       }
+    },
+    "Uses the newer Time in Normoglycemia (TING) lower threshold of %@." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daha yeni Normoglisemide Geçen Süre (TING) alt eşiği olan %@ değerini kullanır."
+          }
+        }
+      },
+      "comment" : "Extended lower range threshold description"
     },
     "Uses the very new – first discussed at ATTD 2025 in Amsterdam, NL – Time in Normoglycemia definition, which adopts its range as all values between the normoglycemic minimum threshold (%@ %@) and %@ %@." : {
       "localizations" : {
@@ -26827,6 +31096,17 @@
       },
       "comment" : "Stats banner hidden face"
     },
+    "Voice" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ses"
+          }
+        }
+      },
+      "comment" : "Display name for the voice-only alarm sound set."
+    },
     "W" : {
       "localizations" : {
         "tr" : {
@@ -26858,6 +31138,17 @@
           }
         }
       }
+    },
+    "Warmup %lld min" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Isınma %lld dk"
+          }
+        }
+      },
+      "comment" : "Watch: minutes left of the sensor's warmup"
     },
     "Warning when bolusing with a very low or forecasted very low glucose." : {
       "localizations" : {
@@ -27063,6 +31354,27 @@
       },
       "extractionState" : "manual"
     },
+    "Weekday" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haftanın Günü"
+          }
+        }
+      }
+    },
+    "Weekly" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Haftalık"
+          }
+        }
+      },
+      "comment" : "A full-word name for a weekly stat."
+    },
     "Weight of 24-hr TDD against 10-day TDD." : {
       "localizations" : {
         "tr" : {
@@ -27094,6 +31406,28 @@
       },
       "comment" : "Headline \"Weighted Average of TDD. Weight of past 24 hours:\"",
       "extractionState" : "manual"
+    },
+    "Weighted hyperglycemia" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ağırlıklı hiperglisemi"
+          }
+        }
+      },
+      "comment" : "Hyperglycemia component multiplied by its GRI weight."
+    },
+    "Weighted hypoglycemia" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ağırlıklı hipoglisemi"
+          }
+        }
+      },
+      "comment" : "Hypoglycemia component multiplied by its GRI weight."
     },
     "Welcome to Trio" : {
       "localizations" : {
@@ -27388,6 +31722,16 @@
         }
       }
     },
+    "When this is on, the urgent low alarm the watch raises for its own readings sounds even in Silent Mode. The watch asks for permission the first time." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu açıkken, saatin kendi ölçümleri için verdiği acil düşük alarmı Sessiz Mod'da bile çalar. Saat ilk seferinde izin ister."
+          }
+        }
+      }
+    },
     "When true, raises BG target when autosens detects sensitivity" : {
       "localizations" : {
         "tr" : {
@@ -27406,6 +31750,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sigmoid Formülü kullanılırken, ağırlıklı Toplam Günlük Dozun duyarlılığa yönelik dinamik ayarlamalar üzerindeki etkisi çok daha düşüktür."
+          }
+        }
+      }
+    },
+    "When your CGM reports a state where it cannot give a usable reading, such as a sensor error or warmup, Trio uploads that state to Nightscout as a note." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CGM'iniz sensör hatası veya ısınma gibi kullanılabilir ölçüm veremediği bir durum bildirdiğinde, Trio bu durumu Nightscout'a not olarak yükler."
+          }
+        }
+      }
+    },
+    "When your CGM reports a state where it cannot give a usable reading, such as a sensor error or warmup, Trio uploads that state to Nightscout as a note. Supported for Dexcom G6 and G7." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CGM'iniz sensör hatası veya ısınma gibi kullanılabilir ölçüm veremediği bir durum bildirdiğinde, Trio bu durumu Nightscout'a not olarak yükler. Dexcom G6 ve G7 için desteklenir."
           }
         }
       }
@@ -27679,6 +32043,16 @@
         }
       }
     },
+    "You've sent several reports today. Please try again tomorrow." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bugün birkaç rapor gönderdiniz. Lütfen yarın tekrar deneyin."
+          }
+        }
+      }
+    },
     "You've successfully completed the initial setup of Trio. Tap 'Get Started' to save your settings and start using Trio." : {
       "localizations" : {
         "tr" : {
@@ -27801,6 +32175,36 @@
         }
       }
     },
+    "Your Logs" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Günlükleriniz"
+          }
+        }
+      }
+    },
+    "Your logs are too large to send. Turn off Attach My Logs and share them on Discord or Facebook instead." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Günlükleriniz göndermek için çok büyük. Günlüklerimi Ekle'yi kapatın ve bunun yerine Discord veya Facebook'ta paylaşın."
+          }
+        }
+      }
+    },
+    "Your logs couldn't be prepared. Try again, or turn off Attach My Logs." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Günlükleriniz hazırlanamadı. Tekrar deneyin veya Günlüklerimi Ekle'yi kapatın."
+          }
+        }
+      }
+    },
     "Your most-used amounts at similar times on similar days. Tap a bolus, a carb amount, or both." : {
       "localizations" : {
         "tr" : {
@@ -27811,6 +32215,16 @@
         }
       },
       "comment" : "Subtitle of the quick-pick treatments pill rows"
+    },
+    "Your Nightscout address, passwords and device serial numbers are removed." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nightscout adresiniz, parolalarınız ve cihaz seri numaralarınız kaldırılır."
+          }
+        }
+      }
     },
     "Your phone or app is not enabled for NFC communications, which is needed to pair to libre2 sensors" : {
       "localizations" : {
@@ -27864,6 +32278,93 @@
           }
         }
       }
+    },
+    "Your watch can get readings straight from your %@. This helps when your iPhone is out of reach.\n\nYour watch shows the readings from your iPhone first. If they stop coming, your watch reads the sensor itself. You then see a small watch symbol in the glucose bubble.\n\nTo turn this on or off, open your %@ settings and use “Read on Apple Watch”." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saatiniz ölçümleri doğrudan %@ cihazınızdan alabilir. Bu, iPhone'unuz uzaktayken yardımcı olur.\n\nSaatiniz önce iPhone'unuzdan gelen ölçümleri gösterir. Bunlar gelmeyi keserse saatiniz sensörü kendisi okur. O zaman glukoz balonunda küçük bir saat simgesi görürsünüz.\n\nBunu açmak veya kapatmak için %@ ayarlarınızı açın ve “Apple Watch'ta Oku” seçeneğini kullanın."
+          }
+        }
+      },
+      "comment" : "A description of how to enable or disable the \"Read on Apple Watch\" feature for a specific CGM device. The argument is the name of the CGM device."
+    },
+    "Your watch can read your %@ by itself when your iPhone is out of reach." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone'unuz uzaktayken saatiniz %@ cihazınızı kendi başına okuyabilir."
+          }
+        }
+      }
+    },
+    "Zone %@" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bölge %@"
+          }
+        }
+      },
+      "comment" : "A label displaying the glycemic risk index zone. The argument is the zone letter (A through E)."
+    },
+    "Zone A (0-20)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bölge A (0-20)"
+          }
+        }
+      },
+      "comment" : "GRI chart legend: risk zone A and its score range."
+    },
+    "Zone B (>20-40)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bölge B (>20-40)"
+          }
+        }
+      },
+      "comment" : "GRI chart legend: risk zone B and its score range."
+    },
+    "Zone C (>40-60)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bölge C (>40-60)"
+          }
+        }
+      },
+      "comment" : "GRI chart legend: risk zone C and its score range."
+    },
+    "Zone D (>60-80)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bölge D (>60-80)"
+          }
+        }
+      },
+      "comment" : "GRI chart legend: risk zone D and its score range."
+    },
+    "Zone E (>80-100)" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bölge E (>80-100)"
+          }
+        }
+      },
+      "comment" : "GRI chart legend: risk zone E and its score range."
     },
     "Zooms continuously, between one hour and a full day on screen." : {
       "localizations" : {
