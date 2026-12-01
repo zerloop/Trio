@@ -393,7 +393,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : " Ü"
+            "value" : " U"
           }
         }
       },
@@ -424,7 +424,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : " Ü/Sa"
+            "value" : " U/sa"
           }
         }
       },
@@ -2215,7 +2215,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "0 Ü/Sa"
+            "value" : "0 U/sa"
           }
         }
       },
@@ -30135,7 +30135,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ü"
+            "value" : "U"
           }
         }
       },
@@ -30156,7 +30156,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ü/Sa"
+            "value" : "U/sa"
           }
         }
       },
@@ -32392,6 +32392,106 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ZT (Sıfır Geçici Bazal)"
+          }
+        }
+      }
+    },
+    "Displays real-time glucose readings from your CGM that were smoothed using the Savatzky-Golay filter. The displayed glucose readings may not match the actual readings from your CGM." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CGM'inizden gelen gerçek zamanlı glukoz ölçümlerini Savitzky-Golay filtresiyle yumuşatılmış olarak gösterir. Gösterilen glukoz ölçümleri, CGM'inizin gerçek ölçümleriyle eşleşmeyebilir."
+          }
+        }
+      }
+    },
+    "For simplicity reasons, oref's various forecast curves are displayed as a \"Cone of Uncertainty\" that depicts a possible, forecasted range of future glucose fluctuation based on the current data and the algothim's result." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basitlik adına, oref'in çeşitli tahmin eğrileri; mevcut verilere ve algoritmanın sonucuna dayanarak gelecekteki olası glukoz dalgalanma aralığını gösteren bir \"Belirsizlik Konisi\" olarak görüntülenir."
+          }
+        }
+      }
+    },
+    "If carb entries decay too slowly, it is possible to set a lower than default setting. But this should typically be adressed by tuning ISF and CR settings instead, which in combination determines the rate of carb decay." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karbonhidrat girişleri çok yavaş azalıyorsa varsayılandan daha düşük bir değer ayarlanabilir. Ancak bu genellikle, birlikte karbonhidrat azalma hızını belirleyen ISF ve CR ayarlarının ince ayarıyla çözülmelidir."
+          }
+        }
+      }
+    },
+    "Profile at 100 %" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Profil %100"
+          }
+        }
+      }
+    },
+    "Setup & Configuraton" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kurulum ve Yapılandırma"
+          }
+        }
+      }
+    },
+    "Submit Ticket on GitHub" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "GitHub'da Sorun Bildir"
+          }
+        }
+      }
+    },
+    "Trio Discord" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio Discord"
+          }
+        }
+      }
+    },
+    "Trio Facebook" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trio Facebook"
+          }
+        }
+      }
+    },
+    "Turning this on will show the grams of carbs needed to prevent a low as a notification badge on the Trio home screen located above the main icon.\n\nOnce enabled, set the Carbs Required Threshold to the lowest number of carbs you'd like to be recommended. A recommendation will not be given if carbs required is below this number.\n\nNote: The carbs suggested with this feature are to be used as a recommendation, not as a requirement. Depending on the current accuracy of your sensor and the accuracy of your settings, the suggested carbs can vary widely. Use your best judgement before injesting the suggested quanitity of carbs." : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bu seçenek açıldığında, düşük glukozu önlemek için gereken karbonhidrat gramı, Trio ana ekranında ana simgenin üstünde bir bildirim rozeti olarak gösterilir.\n\nEtkinleştirdikten sonra Gerekli Karbonhidrat Eşiği'ni, önerilmesini istediğiniz en düşük karbonhidrat miktarına ayarlayın. Gerekli karbonhidrat bu sayının altındaysa öneri verilmez.\n\nNot: Bu özellikle önerilen karbonhidratlar bir zorunluluk değil, bir öneri olarak kullanılmalıdır. Sensörünüzün güncel doğruluğuna ve ayarlarınızın doğruluğuna bağlı olarak önerilen karbonhidrat miktarı büyük ölçüde değişebilir. Önerilen miktarda karbonhidrat almadan önce kendi değerlendirmenizi yapın."
+          }
+        }
+      }
+    },
+    "%@%% Insulin" : {
+      "localizations" : {
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@%% İnsülin"
           }
         }
       }
