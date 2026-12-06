@@ -258,7 +258,8 @@ final class BaseGlucoseStorage: GlucoseStorage, Injectable {
         entry.direction = glucose.direction?.rawValue
         entry.isManual = glucose.mbg != nil
         entry.isUploadedToNS = false
-        entry.isUploadedToHealth = false
+        // Readings that came from Apple Health are already there; uploading them would duplicate every value.
+        entry.isUploadedToHealth = settingsManager.settings.cgm == .appleHealth
         entry.isUploadedToTidepool = false
     }
 
