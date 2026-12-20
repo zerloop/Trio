@@ -12,7 +12,7 @@ jobs:
   identifiers:
     name: Add Identifiers
     needs: validate
-    runs-on: xcode-27
+    runs-on: ${{ vars.GLUKO_BUILD_RUNNER || 'macos-26' }}
     steps:
       # Checks-out the repo
       - name: Checkout Repo
